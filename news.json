@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-29T08:25:07+00:00",
-  "updated": "2026-11-29T08:25:07+00:00",
+  "checked_at": "2026-11-29T14:19:34+00:00",
+  "updated": "2026-11-29T14:19:34+00:00",
   "items": [
     {
       "title": "Dari Bintang, Mitos, hingga Sijago Koat: Cara Orang Mentawai Menjaga Laut",
@@ -13,6 +13,30 @@
     {
       "title": "Transisi Energi Indonesia Masih Hilang Arah",
       "url": "https://mongabay.co.id/2026/11/29/transisi-energi-indonesia-masih-hilang-arah/",
+      "date": "2026-11-29",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Peluru yang Menandai Punahnya Badak Jawa di Belantara Vietnam",
+      "url": "https://mongabay.co.id/2026/11/29/peluru-yang-menandai-punahnya-badak-jawa-di-belantara-vietnam/",
+      "date": "2026-11-29",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Bagaimana Kupu-kupu Raja Bisa Bermigrasi Ribuan Kilometer?",
+      "url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
+      "date": "2026-11-29",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Bukan Sekadar Pohon, Ingul Menyimpan Cerita Budaya dari Danau Toba",
+      "url": "https://mongabay.co.id/2026/11/29/bukan-sekadar-pohon-ingul-menyimpan-cerita-budaya-dari-danau-toba/",
       "date": "2026-11-29",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
@@ -3977,30 +4001,6 @@
       "source": "Conservation International (global)",
       "source_id": "ci",
       "via": "RSS penerbit"
-    },
-    {
-      "title": "The world just gained a marine protected area the size of France",
-      "url": "https://www.conservation.org/news/the-world-just-gained-a-marine-protected-area-the-size-of-france",
-      "date": "2026-06-09",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "What on Earth is ‘blue carbon’?",
-      "url": "https://www.conservation.org/news/what-on-earth-is-blue-carbon",
-      "date": "2026-06-04",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "On island nation, ‘ancestral bond’ to crocodiles is tested",
-      "url": "https://www.conservation.org/news/on-island-nation-ancestral-bond-to-crocodiles-is-tested",
-      "date": "2026-06-01",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 51
+      "count": 54
     },
     {
       "id": "greenpeace",
@@ -4107,7 +4107,7 @@
       "name": "Conservation International (global)",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 28
+      "count": 25
     }
   ],
   "note": "Daftar judul dari RSS/indeks; pembaruan tergantung ketersediaan dan indeksasi sumber. Tidak selalu real-time."
