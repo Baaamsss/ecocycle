@@ -1,7 +1,23 @@
 {
-  "checked_at": "2026-11-29T20:11:09+00:00",
-  "updated": "2026-11-29T14:19:34+00:00",
+  "checked_at": "2026-11-30T02:31:21+00:00",
+  "updated": "2026-11-30T02:31:21+00:00",
   "items": [
+    {
+      "title": "Bagaimana Masa Depan Pantai Bali di Tengah Ancaman Abrasi?",
+      "url": "https://mongabay.co.id/2026/11/30/bagaimana-masa-depan-pantai-bali-di-tengah-ancaman-abrasi/",
+      "date": "2026-11-30",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "PLTS Terapung Waduk Sutami dan Masa Depan Penghidupan Nelayan Malang",
+      "url": "https://mongabay.co.id/2026/11/30/plts-terapung-waduk-sutami-dan-masa-depan-penghidupan-nelayan-malang/",
+      "date": "2026-11-30",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
     {
       "title": "Dari Bintang, Mitos, hingga Sijago Koat: Cara Orang Mentawai Menjaga Laut",
       "url": "https://mongabay.co.id/2026/11/29/dari-bintang-mitos-hingga-sijago-koat-cara-orang-mentawai-menjaga-laut/",
@@ -37,6 +53,22 @@
     {
       "title": "Bukan Sekadar Pohon, Ingul Menyimpan Cerita Budaya dari Danau Toba",
       "url": "https://mongabay.co.id/2026/11/29/bukan-sekadar-pohon-ingul-menyimpan-cerita-budaya-dari-danau-toba/",
+      "date": "2026-11-29",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Baleg Susun RUU Masyarakat Adat, Akankah Pengesahan Tahun Ini?",
+      "url": "https://mongabay.co.id/2026/11/29/baleg-susun-ruu-masyarakat-adat-akankah-pengesahan-tahun-ini/",
+      "date": "2026-11-29",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Remedi FSC, Perubahan Kebijakan untuk Perbaikan Hutan?",
+      "url": "https://mongabay.co.id/2026/11/29/remedi-fsc-perubahan-kebijakan-untuk-perbaikan-hutan/",
       "date": "2026-11-29",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
@@ -3969,38 +4001,6 @@
       "source": "Conservation International (global)",
       "source_id": "ci",
       "via": "RSS penerbit"
-    },
-    {
-      "title": "'My son's son will see this elephant'",
-      "url": "https://www.conservation.org/news/my-sons-son-will-see-this-elephant",
-      "date": "2026-07-06",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "Heal our planet: How we’re protecting Indonesia",
-      "url": "https://www.conservation.org/news/heal-our-planet-how-were-protecting-indonesia",
-      "date": "2026-06-24",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "In Cambodia, communities are racing to save a burning forest",
-      "url": "https://www.conservation.org/news/in-cambodia-communities-are-racing-to-save-a-burning-forest",
-      "date": "2026-06-22",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "Inside the ancient traditions saving nature’s last strongholds",
-      "url": "https://www.conservation.org/news/inside-the-ancient-traditions-saving-natures-last-strongholds",
-      "date": "2026-06-16",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 54
+      "count": 58
     },
     {
       "id": "greenpeace",
@@ -4107,7 +4107,7 @@
       "name": "Conservation International (global)",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 25
+      "count": 21
     }
   ],
   "note": "Daftar judul dari RSS/indeks; pembaruan tergantung ketersediaan dan indeksasi sumber. Tidak selalu real-time."
