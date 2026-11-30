@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-30T08:59:10+00:00",
-  "updated": "2026-11-30T08:59:10+00:00",
+  "checked_at": "2026-11-30T14:39:37+00:00",
+  "updated": "2026-11-30T14:39:37+00:00",
   "items": [
     {
       "title": "Bagaimana Masa Depan Pantai Bali di Tengah Ancaman Abrasi?",
@@ -29,6 +29,14 @@
     {
       "title": "Tawaang, Tanaman Identitas Masyarakat Minahasa yang Tak Pernah Mati",
       "url": "https://mongabay.co.id/2026/11/30/tawaang-tanaman-identitas-masyarakat-minahasa-yang-tak-pernah-mati/",
+      "date": "2026-11-30",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Perjuangan Menjaga Ruang Hidup di Tengah Krisis Ekologis",
+      "url": "https://mongabay.co.id/podcast/2026/11/perjuangan-menjaga-ruang-hidup-di-tengah-krisis-ekologis/",
       "date": "2026-11-30",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
@@ -1041,6 +1049,14 @@
       "source": "Burung Indonesia",
       "source_id": "burung",
       "via": "RSS penerbit"
+    },
+    {
+      "title": "TNBBBR Sambut Tujuh Kandidat Pelepasliaran ke-48 - Borneo Orangutan Survival",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTlRTSUVZUUhwZGhhVG9LMHdab0hsUlhaQlpCZV9JN1VNZmRTLWJEY0pIa2NJS0pSR3FYWldPY2pnS0NMZDVqa3AwcXNPVUxSd0NiM3F3VWpBTGZFVlAzeGlJajZkeDhaSEsxVnRBNElDQzFFa3l6SHowcG5VRHdma3pzdw?oc=5",
+      "date": "2026-11-18",
+      "source": "Borneo Orangutan Survival Foundation (BOSF)",
+      "source_id": "bosf",
+      "via": "Google News RSS"
     },
     {
       "title": "Zara dwie wijaya - Biodiversity Warriors",
@@ -3985,22 +4001,6 @@
       "source": "Conservation International (global)",
       "source_id": "ci",
       "via": "RSS penerbit"
-    },
-    {
-      "title": "White paper: Urgent Action Needed as El Niño and Climate Change Ramp Up the Risk of Peat Fires Across Indonesia",
-      "url": "https://indonesia.wetlands.org/urgent-action-needed-as-el-nino-and-climate-change-increase-risk-of-peat-fires-in-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=urgent-action-needed-as-el-nino-and-climate-change-increase-risk-of-peat-fires-in-indonesia",
-      "date": "2026-08-11",
-      "source": "Wetlands International Indonesia",
-      "source_id": "wetlands",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "Newly protected habitat offers hope for the Siamese crocodile",
-      "url": "https://www.conservation.org/news/newly-protected-habitat-offers-hope-for-the-siamese-crocodile",
-      "date": "2026-08-05",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 60
+      "count": 61
     },
     {
       "id": "greenpeace",
@@ -4086,14 +4086,14 @@
       "name": "Borneo Orangutan Survival Foundation (BOSF)",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 14
+      "count": 15
     },
     {
       "id": "wetlands",
       "name": "Wetlands International Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 1
+      "count": 0
     },
     {
       "id": "konservasi",
@@ -4107,7 +4107,7 @@
       "name": "Conservation International (global)",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 17
+      "count": 16
     }
   ],
   "note": "Daftar judul dari RSS/indeks; pembaruan tergantung ketersediaan dan indeksasi sumber. Tidak selalu real-time."
