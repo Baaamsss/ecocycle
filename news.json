@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-30T14:39:37+00:00",
-  "updated": "2026-11-30T14:39:37+00:00",
+  "checked_at": "2026-11-30T20:15:19+00:00",
+  "updated": "2026-11-30T20:15:19+00:00",
   "items": [
     {
       "title": "Bagaimana Masa Depan Pantai Bali di Tengah Ancaman Abrasi?",
@@ -1933,6 +1933,14 @@
     {
       "title": "Declaration of the Youth of Sumatra to Restore Indonesia - WALHI",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmdiS0lHQlRtUkIzU2o1NFlFVjRzNkl0a0hkZ3o5YWpGR3dCTkk0dUpMb3FXVUhtdkRpRVZyR0ZzenhWTWZzUkhZNmVwZHBfWmt1X252eUVrdkl5eTA3bDRsa1paeDRXR2R0WjNyR0xSZTVENEl2X0g3TkVkMTJKQTlDZWI3TFU?oc=5",
+      "date": "2026-11-04",
+      "source": "WALHI / Friends of the Earth Indonesia",
+      "source_id": "walhi",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "Continue Being Lost, or Get Back on the Right Path - WALHI",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdEhaa2VhNE9PS240SDBtZ2tTSWE3MUlGVEQ3YU03V0tEenNLWW5wcW9LMnhxTFdUUmhNbnNuZWdjQkdhVElKdmswRDlGV25GbGI4bm9LU212Szl6eWQ0emtWOVN2RENEWE5RQjJ4RTd4RUNWUTlqUFJBSUFDOVNESkVybTloUmM?oc=5",
       "date": "2026-11-04",
       "source": "WALHI / Friends of the Earth Indonesia",
       "source_id": "walhi",
@@ -3993,14 +4001,6 @@
       "source": "Conservation International (global)",
       "source_id": "ci",
       "via": "RSS penerbit"
-    },
-    {
-      "title": "What on Earth is ‘eDNA’?",
-      "url": "https://www.conservation.org/news/what-on-earth-is-edna",
-      "date": "2026-08-12",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
     }
   ],
   "status": [
@@ -4023,7 +4023,7 @@
       "name": "WALHI / Friends of the Earth Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 155
+      "count": 156
     },
     {
       "id": "natgeo",
@@ -4107,7 +4107,7 @@
       "name": "Conservation International (global)",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 16
+      "count": 15
     }
   ],
   "note": "Daftar judul dari RSS/indeks; pembaruan tergantung ketersediaan dan indeksasi sumber. Tidak selalu real-time."
