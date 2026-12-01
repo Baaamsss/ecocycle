@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T10:00:13+00:00",
+  "checked_at": "2026-12-01T15:32:41+00:00",
   "updated": "2026-12-01T10:00:13+00:00",
   "items": [
     {
@@ -4042,8 +4042,8 @@
     {
       "id": "ykan",
       "name": "Yayasan Konservasi Alam Nusantara (YKAN)",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 56
     },
     {
