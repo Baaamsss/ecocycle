@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-01T03:23:45+00:00",
-  "updated": "2026-12-01T03:23:45+00:00",
+  "checked_at": "2026-12-01T10:00:13+00:00",
+  "updated": "2026-12-01T10:00:13+00:00",
   "items": [
     {
       "title": "Blue Halo S English Factsheet",
@@ -13,6 +13,22 @@
     {
       "title": "Surf Ecosystem Conservation Factsheet",
       "url": "https://konservasi-id.org/surf-ecosystem-conservation-factsheet/",
+      "date": "2026-12-01",
+      "source": "Konservasi Indonesia",
+      "source_id": "konservasi",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Large-Scale MPAs in Indonesia: A Step Change Towards 30% by 2045",
+      "url": "https://konservasi-id.org/lsmpas-in-indonesia-a-step-change-towards-30-by-2045/",
+      "date": "2026-12-01",
+      "source": "Konservasi Indonesia",
+      "source_id": "konservasi",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Lembar Fakta Blue Halo S",
+      "url": "https://konservasi-id.org/lembar-fakta-blue-halo-s-2/",
       "date": "2026-12-01",
       "source": "Konservasi Indonesia",
       "source_id": "konservasi",
@@ -3985,22 +4001,6 @@
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
       "source_id": "ykan",
       "via": "Google News RSS"
-    },
-    {
-      "title": "Menolak Solusi Palsu, Mendesak Transisi Energi Berkeadilan yang Melindungi Ekosistem Esensial - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjY5ZVZSQnBtWkhSbGk1RlVQdEw3azFtUDNHUkVUdVBKdW9sTlo4NnFId3p0VHN5ZzF1TVowa0lxOXQxTEdwWnpZcWVwa0t4dlZQSld4QjNvMkotSDJCenZDUHRYb1EwVjJFWEJ6d28weGRTYTlndWpoc1RDRi1meGQ0azE5OVczRnRxN09GRjljLUFCVHJkcjBhenlrMkl6TU1ONDR5a2N1bHpYYW5zNUxhS0QyTG8?oc=5",
-      "date": "2026-08-28",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "Greenpeace Indonesia dan Greenpeace Malaysia: Kabut Asap Lintas Batas Bukan Bencana Baru, Pemerintah dan Perusahaan Harus Bertindak Lebih Cepat dan Tegas - Greenpeace",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOZlJhMGM5VUR1LVl4Znd1ZGE1Z0JaWS1xbEVHaGFxT3pZaXN4YlItTFctZ1JGZG1kVUNSVkNWZ1psc0ZJNGtQaUpDdTJrZVRoNlVzR25LdHpITjBSbWZaVmRyOWtReG4zNU5sR3RWTVpnNWo2OGt0VGdlUVduTFkyeWtCLUM4U1R0dG9CTFJUU1Nydkh0Nl9SbG9saHRsS09PeGVWU0ExZWNMTjR4cmpqNUREUzZILVMtT0tSZktlSUJEMzZJZlJrRFJBZUZoRURKVWJyN3kxY20wRXhrZU5nUmJhR1lHakFkYTdVRlVqYVZNTElpWUlHamx6V2lxUnNBUDdwa2s1RHRzVE9oUWt3ckYyY1VjSmRVTGNKcUNmbzlNVEdSeF9sSlB0X0prTldl?oc=5",
-      "date": "2026-08-28",
-      "source": "Greenpeace Indonesia",
-      "source_id": "greenpeace",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4016,14 +4016,14 @@
       "name": "Greenpeace Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 56
+      "count": 55
     },
     {
       "id": "walhi",
       "name": "WALHI / Friends of the Earth Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 156
+      "count": 155
     },
     {
       "id": "natgeo",
@@ -4100,7 +4100,7 @@
       "name": "Konservasi Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 32
+      "count": 34
     },
     {
       "id": "ci",
