@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-01T15:32:41+00:00",
-  "updated": "2026-12-01T10:00:13+00:00",
+  "checked_at": "2026-12-01T21:19:03+00:00",
+  "updated": "2026-12-01T21:19:03+00:00",
   "items": [
     {
       "title": "Blue Halo S English Factsheet",
@@ -32,6 +32,14 @@
       "date": "2026-12-01",
       "source": "Konservasi Indonesia",
       "source_id": "konservasi",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "On a wild African river, the fishers are in charge",
+      "url": "https://www.conservation.org/news/on-a-wild-african-river-the-fishers-are-in-charge",
+      "date": "2026-12-01",
+      "source": "Conservation International (global)",
+      "source_id": "ci",
       "via": "RSS penerbit"
     },
     {
@@ -3643,6 +3651,14 @@
       "via": "RSS penerbit"
     },
     {
+      "title": "STUDI PEMETAAN RITEL: IDENTIFIKASI EKOSISTEM PERITEL DAN KESIAPAN MENUJU POLA MAKAN SEHAT & BERKELANJUTAN DI INDONESIA - WWF-INDONESIA",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVkpIM1RpX1ptTUJHOUk0TE41N0FnRXd2c2J1ZjAzSzc5dzVEdDVBRUxSSEl5Qm41dWhZamg2UFQ5RjNnSUdIWWJ0ZHo1M3BjZVBUdi1xTjRyZlpDbGxJSTVraVZkS2hlR3ZSQW9WS3JUeEttUWRvTmpMUUZyUk5FS0ZJNU5tbFVVMWtKTzJvcDlha0N1bkpUenBhM3RkMElHU0lfN3hGUXc4UzFSZW9wa3pSSEJ0YlZJRWNRa0NiNklDc20zRHA1b1hfdmFFcEZmT3BDbzdZTUU0UQ?oc=5",
+      "date": "2026-09-15",
+      "source": "WWF Indonesia",
+      "source_id": "wwf",
+      "via": "Google News RSS"
+    },
+    {
       "title": "Panel Surya Dorong Kemandirian Energi Warga Kampung Kota Jakarta - Greenpeace",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQmJBaDRMLXZLbTUxV3IxeGwxZE9WTzNiQ1ltdUFaa0k3XzZMQ2thbXVJckpnX2dVT2NQQ2UwMUNFUWNzRGtwalNsd0VLRG9DMFBTMjA0TExhd2pPNUt2V0MzdkNSMkI2dDZxeXZUeHhYbEpWTXBmVVFyMHNkNTFEVnFMNlBnOThFU1R2elZiT1BPNGFTZkNMemFzcWxyWHhaeTJodmdzRkxGT3ZVY1pOR2NnX21vZlhNcWZmeVp4UXNDRWJjNlVuMWJvVlpYUQ?oc=5",
       "date": "2026-09-15",
@@ -3985,22 +4001,6 @@
       "source": "WALHI / Friends of the Earth Indonesia",
       "source_id": "walhi",
       "via": "Google News RSS"
-    },
-    {
-      "title": "Warga Bandung Ngariung Tanpa Plastik di Momen Pawai Bebas Plastik Bandung - Greenpeace",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeW9uRUVCNWplLWtsbzV0b2JhdTdtZHVVSFZ6cF9ZY00yVERIa0hhcEp1T01oaUg2MG1KTmtodnhxZXdYTEZCTTFoeWhFdDRRNHhJMXJJbUo1X3dOT0ZHQjNwYlQzQmpoMzdKSENONTNXS2lfN2RtQVBBNW5KRzJRRWU1ZTNCZzVpbVFfeEJCeEJlUWdMODZTUnliR053QmJqODZfT2lIMDhMV2ZKOGtJRFBNaDZQWjlkVi1PWVNubktFMDF3VHRYSQ?oc=5",
-      "date": "2026-08-30",
-      "source": "Greenpeace Indonesia",
-      "source_id": "greenpeace",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "Yayasan Konservasi Alam Nusantara - Procurement YKAN",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOTW5MYkIwYUFQZVliN011X21OcVB5WWRhbFl2MjJhb1VIMEh4TkxvM3V3eDNSTHdLTWwtWU5VZHJmV1hBb3ZYUGNKRVk0R1IyeHRGajJVQmprcG1pMDBHSHlpQkdLYzNaQVdkenhRQVNOQmNMWnJhT1hOOGpiT01EeC1ZX3hJSVJWUmd5clNIOVZoT05lM0J2UDEzbXMtSEVrUVdLT09VckxmWDZuU2NQWWZ0WDFDTnlxbUZocEZZa2JvcUxadmhMUEc4Zkk5RXpzRnNPemp4aGhpSlM3Rk0wUUc4WGY4UzQ5c21Vd2k2Qm93ZUpUYWZmUFNudTVLMDBLSnd6WUptNFRLNFRMcnhscy1rTDFlYW56dWdZNmtZdWlqaHJxT2pZ?oc=5",
-      "date": "2026-08-28",
-      "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
-      "source_id": "ykan",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4016,7 +4016,7 @@
       "name": "Greenpeace Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 55
+      "count": 54
     },
     {
       "id": "walhi",
@@ -4042,16 +4042,16 @@
     {
       "id": "ykan",
       "name": "Yayasan Konservasi Alam Nusantara (YKAN)",
-      "mode": "unavailable",
-      "label": "Belum dapat diperbarui otomatis",
-      "count": 56
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
+      "count": 55
     },
     {
       "id": "wwf",
       "name": "WWF Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 42
+      "count": 43
     },
     {
       "id": "burung",
@@ -4107,7 +4107,7 @@
       "name": "Conservation International (global)",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 13
+      "count": 14
     }
   ],
   "note": "Daftar judul dari RSS/indeks; pembaruan tergantung ketersediaan dan indeksasi sumber. Tidak selalu real-time."
