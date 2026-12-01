@@ -1,7 +1,23 @@
 {
-  "checked_at": "2026-11-30T20:15:19+00:00",
-  "updated": "2026-11-30T20:15:19+00:00",
+  "checked_at": "2026-12-01T03:23:45+00:00",
+  "updated": "2026-12-01T03:23:45+00:00",
   "items": [
+    {
+      "title": "Blue Halo S English Factsheet",
+      "url": "https://konservasi-id.org/blue-halo-s-english-factsheet/",
+      "date": "2026-12-01",
+      "source": "Konservasi Indonesia",
+      "source_id": "konservasi",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Surf Ecosystem Conservation Factsheet",
+      "url": "https://konservasi-id.org/surf-ecosystem-conservation-factsheet/",
+      "date": "2026-12-01",
+      "source": "Konservasi Indonesia",
+      "source_id": "konservasi",
+      "via": "RSS penerbit"
+    },
     {
       "title": "Bagaimana Masa Depan Pantai Bali di Tengah Ancaman Abrasi?",
       "url": "https://mongabay.co.id/2026/11/30/bagaimana-masa-depan-pantai-bali-di-tengah-ancaman-abrasi/",
@@ -37,6 +53,14 @@
     {
       "title": "Perjuangan Menjaga Ruang Hidup di Tengah Krisis Ekologis",
       "url": "https://mongabay.co.id/podcast/2026/11/perjuangan-menjaga-ruang-hidup-di-tengah-krisis-ekologis/",
+      "date": "2026-11-30",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Panen Air Laut dan Udara dari Daerah Kering di Kupang [1]",
+      "url": "https://mongabay.co.id/2026/11/30/panen-air-laut-dan-udara-dari-daerah-kering-di-kupang-1/",
       "date": "2026-11-30",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
@@ -1421,6 +1445,14 @@
     {
       "title": "Center of Excellence Alor Marine Protected Area - WWF-INDONESIA",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qc1RPdXRXMlNoYVB2QjhESV9GVHRrcFpBbGl4TXR0elFHclNpVGE3WW1sdWh5REIxOWV3T3U3YXlFbjhFMXNNcUdlM1FFN2xNTUZKYnE2ZWkzanVvVGhDZWlIUk00MVpHZEwwXzFfSWtvLWVpcnZtdjExMA?oc=5",
+      "date": "2026-11-12",
+      "source": "WWF Indonesia",
+      "source_id": "wwf",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "WAKATOBI FISHERMEN NOW HAVE TO GO FURTHER OUT TO SEA - WWF-INDONESIA",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LLXBQUGhra01EVWxFdzg5Mm5xN2NQWHlrUEpadFBHczF1ckFxVHBuUGFrczBKQmkyTnp3ZzIxUEpzZUhQOXZSYUVEaGYtU2pWRnVzWjRidzk5X2EtVkRNT0lXOGZpM0JMWm1GM0phcmF3YWlSeURleU13cTl0UQ?oc=5",
       "date": "2026-11-12",
       "source": "WWF Indonesia",
       "source_id": "wwf",
@@ -3969,38 +4001,6 @@
       "source": "Greenpeace Indonesia",
       "source_id": "greenpeace",
       "via": "Google News RSS"
-    },
-    {
-      "title": "News spotlight: In the wake of deadly floods, one expert’s case for nature",
-      "url": "https://www.conservation.org/news/news-spotlight-in-the-wake-of-deadly-floods-one-experts-case-for-nature",
-      "date": "2026-08-28",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "BAGAIMANA TINGKAT KEMATANGAN GONAD IKAN BISA MEMBANTU STOK PERIKANAN DI MASA DEPAN? - WWF-INDONESIA",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOENJdk5zcHVSSy1CVkdyOW8wRGFMRjkzY2pvdWhtU0NBMzNWX3pBeUMzalNoaFlSZmVZVFdiTGc2STgxLWpOSXlEWlA2b0IwbGE1ajlhYWFETVRBQUlFZzhvblZiWkVsbEFmZnpFWERCWUZEcHVXSnBTMXFyMVZjV20xa0JLcEJiaC1uOVphVkhYRENUUVFHQzJuLXFBd0NtLVYyOUc0a0VxR2lwSWc?oc=5",
-      "date": "2026-08-27",
-      "source": "WWF Indonesia",
-      "source_id": "wwf",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "Greenpeace: Putusan Bebas Kasus Da Wang Menunjukkan Betapa Sulitnya Awak Kapal Mendapatkan Keadilan - Greenpeace",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVTFGZXFzM3RtTHo4dXRwZ0ZVREFMRHNPLXUzeHkxRmVrOWlSVHl5MlNRX2pLbzFISWVQdnpoeEdIU1cwOGd0eW9aM3J3WjBnUWMyTk1veXdicVhCNGhMekx1SF9oLUdJNzk4c2JfR0xwYTE3STVsRk1heHYzOTIyWTloQWFUV0hVUElPUHBzcFNEWmt0dnh2UHFTQXpWUnEyMjJUTThZdzI1bGN5RnVoMzZNSTJiLTA3NURSZlBiYk9BdHBhOFBLaDFrdDZpeUxEckdyQ01EREFSWWZRU1JmQU15WmF1SFYyQ0E?oc=5",
-      "date": "2026-08-27",
-      "source": "Greenpeace Indonesia",
-      "source_id": "greenpeace",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "To save the reef, this island is raising clams by hand",
-      "url": "https://www.conservation.org/news/to-save-the-reef-this-island-is-raising-clams-by-hand",
-      "date": "2026-08-19",
-      "source": "Conservation International (global)",
-      "source_id": "ci",
-      "via": "RSS penerbit"
     }
   ],
   "status": [
@@ -4009,14 +4009,14 @@
       "name": "Mongabay Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 61
+      "count": 62
     },
     {
       "id": "greenpeace",
       "name": "Greenpeace Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 57
+      "count": 56
     },
     {
       "id": "walhi",
@@ -4100,14 +4100,14 @@
       "name": "Konservasi Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 30
+      "count": 32
     },
     {
       "id": "ci",
       "name": "Conservation International (global)",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 15
+      "count": 13
     }
   ],
   "note": "Daftar judul dari RSS/indeks; pembaruan tergantung ketersediaan dan indeksasi sumber. Tidak selalu real-time."
