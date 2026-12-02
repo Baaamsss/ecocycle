@@ -1,7 +1,15 @@
 {
-  "checked_at": "2026-12-01T21:19:03+00:00",
-  "updated": "2026-12-01T21:19:03+00:00",
+  "checked_at": "2026-12-02T03:38:39+00:00",
+  "updated": "2026-12-02T03:38:39+00:00",
   "items": [
+    {
+      "title": "Wilayah Tangkap dan Hak Petuanan Masyarakat Jadi Kunci Rancangan Kawasan Konservasi Laut Skala Besar di Laut Banda",
+      "url": "https://konservasi-id.org/wilayah-tangkap-dan-hak-petuanan-masyarakat-jadi-kunci-rancangan-kawasan-konservasi-laut-skala-besar-di-laut-banda/",
+      "date": "2026-12-02",
+      "source": "Konservasi Indonesia",
+      "source_id": "konservasi",
+      "via": "RSS penerbit"
+    },
     {
       "title": "Blue Halo S English Factsheet",
       "url": "https://konservasi-id.org/blue-halo-s-english-factsheet/",
@@ -3993,14 +4001,6 @@
       "source": "WWF Indonesia",
       "source_id": "wwf",
       "via": "Google News RSS"
-    },
-    {
-      "title": "Tanggung Jawab Korporasi dan Jaminan Kesehatan Gratis bagi Korban Karhutla - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ240NHlxcEcwWHZRZ25JcjVfX01SYWNTZ2tsRTNidmVaVUdSdUEwb0JuOUpaYWFUbTZPQlJCN0pYaHBwREp1ZUdOcFJPaVhqTk9GaXRjYlNHUFdWNnlHbnRwSFFuT3huRjNnYWg5d0FqU2JwT3o4TkZuUTlrTmdmSUloOFpVYnlhdnFvbXFlQmcwZmlHYmF3blFEMTlCNlk?oc=5",
-      "date": "2026-08-30",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4023,7 +4023,7 @@
       "name": "WALHI / Friends of the Earth Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 155
+      "count": 154
     },
     {
       "id": "natgeo",
@@ -4100,7 +4100,7 @@
       "name": "Konservasi Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 34
+      "count": 35
     },
     {
       "id": "ci",
