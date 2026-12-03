@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T03:52:29+00:00",
+  "checked_at": "2026-12-03T10:01:06+00:00",
   "updated": "2026-12-03T03:52:29+00:00",
   "items": [
     {
@@ -4063,8 +4063,8 @@
     {
       "id": "wcs",
       "name": "Wildlife Conservation Society (WCS) Indonesia",
-      "mode": "unavailable",
-      "label": "Belum dapat diperbarui otomatis",
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
       "count": 2
     },
     {
