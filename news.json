@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-02T21:21:45+00:00",
-  "updated": "2026-12-02T21:21:45+00:00",
+  "checked_at": "2026-12-03T03:52:29+00:00",
+  "updated": "2026-12-03T03:52:29+00:00",
   "items": [
     {
       "title": "BOCC26_Southeast Asia_Bahasa.docx - Rainforest Action Network",
@@ -13,6 +13,14 @@
     {
       "title": "Wilayah Tangkap dan Hak Petuanan Masyarakat Jadi Kunci Rancangan Kawasan Konservasi Laut Skala Besar di Laut Banda",
       "url": "https://konservasi-id.org/wilayah-tangkap-dan-hak-petuanan-masyarakat-jadi-kunci-rancangan-kawasan-konservasi-laut-skala-besar-di-laut-banda/",
+      "date": "2026-12-02",
+      "source": "Konservasi Indonesia",
+      "source_id": "konservasi",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Legal Opinion on Trust Fund Structuring Options for the Sustainable Financing of the Batang Toru Forest Ecosystem (BTFE)",
+      "url": "https://konservasi-id.org/legal-opinion-on-trust-fund-structuring-options-for-the-sustainable-financing-of-the-batang-toru-forest-ecosystem-btfe/",
       "date": "2026-12-02",
       "source": "Konservasi Indonesia",
       "source_id": "konservasi",
@@ -3419,7 +3427,7 @@
       "via": "Google News RSS"
     },
     {
-      "title": "Pendampingan Desa dan Komunitas Pesisir Berbasis Pendekatan SIGAP di Kabupaten Rote Ndao - Yayasan Konservasi Alam Nusantara (YKAN)",
+      "title": "Pendampingan Desa dan Komunitas Pesisir Berbasis Pendekatan SIGAP di Kabupaten Rote Ndao - Procurement YKAN",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUDM3c0ZvVUR5ZVQyTW5EWlRQTy1OQVhwLTUxLWF1RmoyUGNzQ1VRbmFtaXVCS2JCSkZpNGgxX215Z3VmSWFqWTEwZEsxTFFNSkdXc0QyTE5OZzJCcDhlMEpuZnFsR1VwV2RyNDE1dkZHVTA1RldfdGJ0bVdUelZta09OVHRRRU9OeWtFdmhsaVNjLU5mWEJ5cHZrU2lJZ0hGVXh1REZYYnkzTlBLLUVQc3ltRzRod2hGUzdTVmR0REhfd1gtU1BzY2lDY0pTUzJFenI1cA?oc=5",
       "date": "2026-09-25",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
@@ -3993,14 +4001,6 @@
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
       "source_id": "ykan",
       "via": "Google News RSS"
-    },
-    {
-      "title": "Transboundary Haze is an Ecological Crisis: Coalition Urges Transnational Corporate Responsibility and Recognition of Ecocide - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNXNoMF9NUDJzemNFMlppakJZbWtwaGVWYzNidS1jN0FtWTFzRGI0eUZoSmdCWWFBZnlGQl9uZFRyWXhLVW45WE1BdGp6R1RqbG93c0pfUktTcGFOZmNtSG4wX1pwY2FOODMwbzk0OWdadkdnVnJ3MUNxX2VqXzhXS1VXX3ozTFozNDY4a0dJeE8xeHZZUTJBWDI3cGwxdWQycExKREhrc0RVYkltTEVCMDQyZ3AwT09LaGg1NFRybTZhWmJDR0wxVlV1elNzTTBqcFFDNnNOZEpaUXdlcUh2S09n?oc=5",
-      "date": "2026-09-09",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4023,7 +4023,7 @@
       "name": "WALHI / Friends of the Earth Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 155
+      "count": 154
     },
     {
       "id": "natgeo",
@@ -4056,15 +4056,15 @@
     {
       "id": "burung",
       "name": "Burung Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "publisher_rss",
+      "label": "RSS penerbit",
       "count": 21
     },
     {
       "id": "wcs",
       "name": "Wildlife Conservation Society (WCS) Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 2
     },
     {
@@ -4100,7 +4100,7 @@
       "name": "Konservasi Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 35
+      "count": 36
     },
     {
       "id": "ci",
