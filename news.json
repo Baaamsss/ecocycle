@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T14:22:40+00:00",
+  "checked_at": "2026-12-05T20:11:30+00:00",
   "updated": "2026-12-05T14:22:40+00:00",
   "items": [
     {
@@ -4007,8 +4007,8 @@
     {
       "id": "mongabay",
       "name": "Mongabay Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 183
     },
     {
@@ -4021,8 +4021,8 @@
     {
       "id": "walhi",
       "name": "WALHI / Friends of the Earth Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 128
     },
     {
@@ -4035,22 +4035,22 @@
     {
       "id": "kehati",
       "name": "Yayasan KEHATI",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 22
     },
     {
       "id": "ykan",
       "name": "Yayasan Konservasi Alam Nusantara (YKAN)",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 35
     },
     {
       "id": "wwf",
       "name": "WWF Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 25
     },
     {
@@ -4063,8 +4063,8 @@
     {
       "id": "wcs",
       "name": "Wildlife Conservation Society (WCS) Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 2
     },
     {
@@ -4084,8 +4084,8 @@
     {
       "id": "bosf",
       "name": "Borneo Orangutan Survival Foundation (BOSF)",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 13
     },
     {
