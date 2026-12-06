@@ -1,10 +1,18 @@
 {
-  "checked_at": "2026-12-06T08:24:36+00:00",
-  "updated": "2026-12-06T08:24:36+00:00",
+  "checked_at": "2026-12-06T14:16:46+00:00",
+  "updated": "2026-12-06T14:16:46+00:00",
   "items": [
     {
       "title": "Dari Kuliner ke Dunia Sains, Pecel Madiun Jadi Nama Spesies Cecak - Mongabay.co.id",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzJkaVlkS1JFaXRCMVBwU3dZSlBib0RacWlQWEltbGx1OHhLcU1EUWNIb2tJM0ZqYUs5WFB5QXVNcTAwUGs5TTg1ZGFibnhUMjZ1TnZTRXozY2pSSDQ1N1JRMXJ2STJhR2tzYjh3a2NGN2lQSUdJWnlKdFd0NDhhU0JNVWY4RFJMa0tjajBNUkdtQmRFeTN1bE1tQ2VqMzV6?oc=5",
+      "date": "2026-12-06",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "Ketika Adat Menyelamatkan Jalak Bali dari Kepunahan - Mongabay.co.id",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONExxaDhXWUtIQUpiOURLQ2lZR1ZlcHZxUkE3ZmpVYjJiaTJmVVVHZ0g2U1lvaWY3elNrNjUyUHFVSEhoVHhhQjhNLUpRRzZNenlpOS1KM2hyZ3QtVkJrX0RVc3BOZWpKYWVLUVRLRUI1XzZpN1RuaHY4UGF0Z3I5VXVaTTRLb1FPdlBGRDlmVQ?oc=5",
       "date": "2026-12-06",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
@@ -2107,6 +2115,14 @@
       "via": "Google News RSS"
     },
     {
+      "title": "Burung Mungil Ini Punya Peran Penting di Ekosistem, Kenapa Disebut Burung Gereja? - Mongabay.co.id",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQlRhdWo4aTZVMnBDOEkyaHc4b0tZOVRNT1dyeXk5ZFB6cG5hamtTYXQycjVaQXN4c3RwYXFxYzhnZlB0RWlxX3NPTUVzWk1SRm1SaF9SMnJ6bTZ0WmFYTHRUQWRPejI4QzQ0V0hTR1B1R0g1TnQwdC0xY254MGg1TE5FVUg5bkthQUFSZkhVNU1HbTIxUFQ4TkhQXzRIQ2ZCLXB4Um5Dc3JYZnRQeERWVWxETkg?oc=5",
+      "date": "2026-11-15",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "Google News RSS"
+    },
+    {
       "title": "How canopy structure influences LiDAR-derived mangrove biomass estimates and carbon accounting",
       "url": "https://konservasi-id.org/how-canopy-structure-influences-lidar-derived-mangrove-biomass-estimates-and-carbon-accounting/",
       "date": "2026-11-15",
@@ -3985,22 +4001,6 @@
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
       "via": "Google News RSS"
-    },
-    {
-      "title": "Langit Kalteng Menguning Berselimut Asap Kebakaran Hutan dan Gambut - Mongabay.co.id",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlNXZUc1TjFQSjJONlFSSldlcVMtUVlqRXJ1MEVjOUV5bXViSVhVREpmQnh2eFE1QTZaSzRMV2NZd1VJZ2plalZyQ0VuMU1wcENQOE1jQTdTUzVseFA0YThMTUJGOUVwMGRrZ0s1WmU1MFBTajRaY25GSzNNNXJ2bVdFMGRnR25BRFowbUw3WjJwTm5JX1Qxc2p6ek5DMEwwTTRvTA?oc=5",
-      "date": "2026-10-17",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "Adoption Amount - Borneo Orangutan Survival Foundation",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWFFUWlWNjhIY25oSDF0bFhVaVFyNjdPTDI2M0RsZGpwd0ZCN0U5dTk3Qm9vdXZFZEpfMGpSbXZycV96TVJIVk5GWi1jeDNTUTRKenBhR29VTDZWRTJVVm5kX0JJMHc1Y3ZqNjc5NFdQeTRDZzlXcXp4VzZvRHZpSEZLVTc1NWxsU2xPQlhIaDhEenBSMU1kX055bnZpWHpTT2ZlbjJpWkZoNnh0UWJIWEJvbUNXMUE5Rl9zbHVB?oc=5",
-      "date": "2026-10-17",
-      "source": "Borneo Orangutan Survival Foundation (BOSF)",
-      "source_id": "bosf",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 187
+      "count": 188
     },
     {
       "id": "greenpeace",
@@ -4086,7 +4086,7 @@
       "name": "Borneo Orangutan Survival Foundation (BOSF)",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 13
+      "count": 12
     },
     {
       "id": "wetlands",
