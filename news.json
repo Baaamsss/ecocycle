@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-07T20:39:59+00:00",
-  "updated": "2026-12-07T20:39:59+00:00",
+  "checked_at": "2026-12-08T02:31:14+00:00",
+  "updated": "2026-12-08T02:31:14+00:00",
   "items": [
     {
       "title": "KEMITRAAN MULTIPIHAK PERKUAT KAPASITAS DAN PRODUKTIVITAS PETANI KARET DI KUANTAN SINGINGI - WWF-INDONESIA",
@@ -259,7 +259,7 @@
       "via": "Google News RSS"
     },
     {
-      "title": "Kerja Sama Kemenhut dan YKAN Buka Babak Baru Pengelolaan Hutan Lestari - Yayasan Konservasi Alam Nusantara (YKAN)",
+      "title": "Kerja Sama Kemenhut dan YKAN Buka Babak Baru Pengelolaan Hutan Lestari - Yayasan Konservasi Alam Nusantara",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZDA1TFFkemV1d21aRXhXTDZYRi1MWEpIUlpRMWlfZ1BuVkY4YUxUYk9zUmJxY1FJX05qR1VFOUFiTXJjVldUaHJQNHBaMmdVUkxOXzlBVFVUWHZwaUN1ckRpZ0dZUmUza25tSjZjSGVlZHNpRk9maUtMcFgtTFJoNFJIWXBiWFByMzJhYlhPRXFNYVVNZ3ZJ?oc=5",
       "date": "2026-12-03",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
@@ -2987,7 +2987,7 @@
       "via": "Google News RSS"
     },
     {
-      "title": "Menjaga Penyu di Berau, Mendorong Peran Masyarakat dalam Perlindungan Habitat - Yayasan Konservasi Alam Nusantara (YKAN)",
+      "title": "Menjaga Penyu di Berau, Mendorong Peran Masyarakat dalam Perlindungan Habitat - Yayasan Konservasi Alam Nusantara",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJnLVhoWHZaMWZqdFVVclg1YTFwcHRiTWY0MjFZVGVfbmVvUVE1WFFWTnphTmRGY0VYVGtMR0thWk96aTFPb2dSSW41R2pjazhQVGFpNXlqYlp5MWtoTFNpSDdZaWdEYlhlS01na2FBZk5OWVl5NXFiUmV3NVdHV29YS0ZfUmVTelM0cTc2eGQ3aGtyVnBFbmFralJyaEVzTHc?oc=5",
       "date": "2026-11-06",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
@@ -4021,8 +4021,8 @@
     {
       "id": "walhi",
       "name": "WALHI / Friends of the Earth Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 130
     },
     {
@@ -4049,8 +4049,8 @@
     {
       "id": "wwf",
       "name": "WWF Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 25
     },
     {
