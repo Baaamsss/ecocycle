@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T20:21:25+00:00",
-  "updated": "2026-12-08T20:21:25+00:00",
+  "checked_at": "2026-12-09T02:31:35+00:00",
+  "updated": "2026-12-09T02:31:35+00:00",
   "items": [
     {
       "title": "DISPERINDAG JABAR DAN WWF-INDONESIA DORONG UMKM ADOPSI RENCANA AKSI KEBERLANJUTAN UNTUK PERKUAT DAYA SAING - WWF-INDONESIA",
@@ -3107,7 +3107,7 @@
       "via": "Google News RSS"
     },
     {
-      "title": "Pengelolaan Kawasan Konservasi Perairan Menuju Indonesia 30x45 - Yayasan Konservasi Alam Nusantara (YKAN)",
+      "title": "Pengelolaan Kawasan Konservasi Perairan Menuju Indonesia 30x45 - Yayasan Konservasi Alam Nusantara",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb0twcDdRNU8tV1A4UkNVMWhqMmE5bm50Mm1McFd2bkdKTUJqMXRJZ0d4bkxaZXA5eHZrdzlaRkplSGQ5QUdRUjR0M3R2bzc0dEhzbXFQcy00Z25qemV6c1Nfb3BmU3hZbE1jMno2d2tjaWd2STBVdXNIZk54aVV2bjRya0J6ZThFRmczdVlwVW85RUotSC1iT29QQXluQUtRVldER3Y1SmU1Ui1SenVTbks5WVZfb2s2TGVnbGVCTlFzUjN5VEpEaVVRZk02U0doSy05eWhOS2s3allULXJyNWpVTGFzclB1?oc=5",
       "date": "2026-11-05",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
@@ -3539,7 +3539,7 @@
       "via": "Google News RSS"
     },
     {
-      "title": "BRIN dan YKAN Perkuat Restorasi Gambut Berbasis Sains - Yayasan Konservasi Alam Nusantara (YKAN)",
+      "title": "BRIN dan YKAN Perkuat Restorasi Gambut Berbasis Sains - Yayasan Konservasi Alam Nusantara",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDk3NVlPcUxEN29HMUVia1hFVUowdVUzVEJFQU1PdDBXRXl3S3NyaG1NYVE0QWxhZzg0a3M0UnFxWHc2TjU4MURqRk5RUl9QZC1SYl9MMWlPdmE3TWc3MlBLeWdoQzFKTDg4cldMZjlKZ2IzM1FnRDFnWjVrLWdScko0M0dUMDlFVmhuVFVRVkc2XzIwSEtOVjhmRHU?oc=5",
       "date": "2026-10-30",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
@@ -4084,8 +4084,8 @@
     {
       "id": "bosf",
       "name": "Borneo Orangutan Survival Foundation (BOSF)",
-      "mode": "unavailable",
-      "label": "Belum dapat diperbarui otomatis",
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
       "count": 8
     },
     {
