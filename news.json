@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-12T08:56:56+00:00",
-  "updated": "2026-12-12T08:56:56+00:00",
+  "checked_at": "2026-12-12T14:40:25+00:00",
+  "updated": "2026-12-12T14:40:25+00:00",
   "items": [
     {
       "title": "Consultant for Site-Based Cost-Benefit Analysis (CBA) and Carrying Capacity Study for East Bintan Marine Protected Area",
@@ -29,6 +29,14 @@
     {
       "title": "TIM KKN-PPM UGM Alor Carita 2026* Archives - Mongabay.co.id",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HWi1lZjdERmptRkpySENiS3VVaXA1TkJHWmxxUkdrTkFKLVo2dGs2M2dBVXZ6d3p1bl81bV8wUHhJVnItc1JVdmF1eFlGZ09LVkZwcU8wZkhhRHNKckktOV8tN3d2WDY5a096S3M4OVQ?oc=5",
+      "date": "2026-12-11",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "Apa Bedanya Gelombang Laut dan Ombak? - Mongabay.co.id",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ObWJIN2xKWndsblgwUkZBWm13SDJLYS1LanNybzZ2cF9xczlEVlZ2SWV3Y1R6SC1CUlF2cEpTdlpuT2V3dzlqM1NYQUh3dEIwSUtoamYzRnZxS01XaUtiSW1yY285ZlNDMkg1bjZLWmpQcEk3enc1N28zbw?oc=5",
       "date": "2026-12-11",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
@@ -2819,7 +2827,7 @@
       "via": "RSS penerbit"
     },
     {
-      "title": "PERJALANAN ORANGUTAN BENI SI “BIG BOY” DI NYARU MENTENG - Borneo Orangutan Survival",
+      "title": "PERJALANAN ORANGUTAN BENI SI “BIG BOY” DI NYARU MENTENG - Borneo Orangutan Survival Foundation",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObEZfamt0RU5VV2ttQ1ozdkpEdy1feUlpWTEzcmpnY3J1Mm1xQXE0VUw0MFpTQzRpQUNXX2ozb250Z1ZkSzhkUnBxd3dGT2I2d3VOV0VibldsSTltYkhKb09RWWhIVGtiQ2xJS3pjajd5U3M0UEJzM191VjVHR3dNZk1Ba3AyQQ?oc=5",
       "date": "2026-11-16",
       "source": "Borneo Orangutan Survival Foundation (BOSF)",
@@ -3651,7 +3659,7 @@
       "via": "Google News RSS"
     },
     {
-      "title": "Menjaga Penyu di Berau, Mendorong Peran Masyarakat dalam Perlindungan Habitat - Yayasan Konservasi Alam Nusantara",
+      "title": "Menjaga Penyu di Berau, Mendorong Peran Masyarakat dalam Perlindungan Habitat - Yayasan Konservasi Alam Nusantara (YKAN)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJnLVhoWHZaMWZqdFVVclg1YTFwcHRiTWY0MjFZVGVfbmVvUVE1WFFWTnphTmRGY0VYVGtMR0thWk96aTFPb2dSSW41R2pjazhQVGFpNXlqYlp5MWtoTFNpSDdZaWdEYlhlS01na2FBZk5OWVl5NXFiUmV3NVdHV29YS0ZfUmVTelM0cTc2eGQ3aGtyVnBFbmFralJyaEVzTHc?oc=5",
       "date": "2026-11-06",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
@@ -3993,14 +4001,6 @@
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
       "via": "Google News RSS"
-    },
-    {
-      "title": "Manta Impact Bond",
-      "url": "https://konservasi-id.org/manta-impact-bond-factsheet/",
-      "date": "2026-11-03",
-      "source": "Konservasi Indonesia",
-      "source_id": "konservasi",
-      "via": "RSS penerbit"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 218
+      "count": 219
     },
     {
       "id": "greenpeace",
@@ -4100,7 +4100,7 @@
       "name": "Konservasi Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 27
+      "count": 26
     },
     {
       "id": "ci",
