@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-14T15:16:58+00:00",
-  "updated": "2026-12-14T15:16:58+00:00",
+  "checked_at": "2026-12-14T20:42:47+00:00",
+  "updated": "2026-12-14T20:42:47+00:00",
   "items": [
     {
       "title": "Tarsius Belitung: Primata Kecil Yang Menyimpan Cerita Besar Tentang Sejarah Alam Nusantara - Biodiversity Warriors",
@@ -13,6 +13,14 @@
     {
       "title": "irfan Maulana dan Junaidi Hanafiah Archives - Mongabay.co.id",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84MVdKMWNFXzh1MWRwYVpRekNxM2lkNWRlY0s1eWRoQzVJZC1aem94djlfOTRnTUNTZ0VGS2xUWjgtVHRGWHZmTFV6Z1dyb3FRNnFtRHphb09JVlQ0WGhIQUo2SmRBN1BVOF90QU5Nc09DRlk?oc=5",
+      "date": "2026-12-14",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "Bagaimana Ular Piton Berukuran Besar Bisa Hidup di Perkotaan? - Mongabay.co.id",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXhBX2NEWmFvZEV1dEotakFEdWdPVWRsSnBWMnItcWwtTlRzSHpKT21rYVN0MW9qMFktSHFhb0JjZWNuaUNfS01zeTg4dm85Zk1FbUsyaGRjc3UweklQamxsN2Y0MFVFTGxOdGVtcFBMbTdiUExGQkxlU0I5VzlyRk9sTnA5Y3JtOVdsdmZ5VlY2MEdYSDJIT3JRMA?oc=5",
       "date": "2026-12-14",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
@@ -2443,7 +2451,7 @@
       "via": "Google News RSS"
     },
     {
-      "title": "Pengelolaan Perikanan Berbasis Sains di TNP Laut Sawu - Yayasan Konservasi Alam Nusantara",
+      "title": "Pengelolaan Perikanan Berbasis Sains di TNP Laut Sawu - Yayasan Konservasi Alam Nusantara (YKAN)",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdVdpX3YwTC02Tnd4anRPZGhpc1FzSURQbGUyQlBla2I2bC1fYTJ0SEdsT2ZmR3VMRmd2aERDZTUzMlRydVduUlNTTE5tVmd3Qjlyem9JNTRjbll2bjR4bklKMk94MGJJazFSMmI2YVNQaWxuWFMtX3JWVTUweXN4Vk43U0c5cmlaSnFsQzhmellCelIyZGk2TUstdWVhOXBLMHd4ampfMzRWdw?oc=5",
       "date": "2026-11-20",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
@@ -3993,14 +4001,6 @@
       "source": "Borneo Orangutan Survival Foundation (BOSF)",
       "source_id": "bosf",
       "via": "Google News RSS"
-    },
-    {
-      "title": "Rifka Agnes: Dari Desa Kaki Merapi ke Gerakan Hijau Nasional - Biodiversity Warriors",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUHp2VU5haVBDRTQ0bkN0Z2hLUTkxZHJTYy1JTUduTmRjNEQ5TS16TUU2X0l1YkZ4VDlja0RtdjBDS29sa2owd2g1d1JiRk01VFc3RGs4UXhOZzhMajBDTGpjWmFGbWljWjlSNkhJejZXMVlnd3Jwak92VHZNaVFkUWx4T25FX2JmWXVhc0hOdzhGd3YzTHVtd2c2cUxMU2R5ZDhhZERpTVZPaVpFczIyT1RlY19VZV84?oc=5",
-      "date": "2026-11-04",
-      "source": "Yayasan KEHATI",
-      "source_id": "kehati",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 227
+      "count": 228
     },
     {
       "id": "greenpeace",
@@ -4021,8 +4021,8 @@
     {
       "id": "walhi",
       "name": "WALHI / Friends of the Earth Indonesia",
-      "mode": "unavailable",
-      "label": "Belum dapat diperbarui otomatis",
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
       "count": 118
     },
     {
@@ -4037,7 +4037,7 @@
       "name": "Yayasan KEHATI",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 16
+      "count": 15
     },
     {
       "id": "ykan",
