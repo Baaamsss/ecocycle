@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-15T09:24:08+00:00",
-  "updated": "2026-12-15T09:24:08+00:00",
+  "checked_at": "2026-12-15T15:04:54+00:00",
+  "updated": "2026-12-15T15:04:54+00:00",
   "items": [
     {
       "title": "Yayasan Konservasi Alam Nusantara - Procurement YKAN",
@@ -217,6 +217,14 @@
       "source": "Burung Indonesia",
       "source_id": "burung",
       "via": "RSS penerbit"
+    },
+    {
+      "title": "Peneliti Rumuskan Langkah Perlindungan Gambut Pasca Karhutla 2026 - Yayasan Konservasi Alam Nusantara (YKAN)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjFJeGcwaHhsT1YxR3c3cGFuVk1HdEJ2YWlUbXpmYUNsSmdqdFk1NWJPOXIyOXBLWkhfS2pZTzZ5WTJkSFJCb29WWGVuVk8xN296V0RzaFpDSWd3Vjd6MkY1SzlkNDNxcnFVdWtfVWhiRVc4bGtIUHV0MHNzam4yRG1yWjlEWDdvakZleHh4eDdFdzdFX05zblpxV2w?oc=5",
+      "date": "2026-12-11",
+      "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
+      "source_id": "ykan",
+      "via": "Google News RSS"
     },
     {
       "title": "KEHATI - KEHATI",
@@ -3993,14 +4001,6 @@
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
       "via": "Google News RSS"
-    },
-    {
-      "title": "Cagar Alam Jantho dan Masa Depan Orangutan Sumatera - Mongabay.co.id",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2dJTlBhemNDQjBfVXZ6X3VtTWwxT1JNbFQ4bjVpX0tGeFl5VXVvbjN1SnY3UGVSUmJrbl9jV0tkRnBQODJDRld4UnJYbURjNGpOc2tmcXFBRDNrSmpsY0VTbnJ6Sk9uLWdXYWFJeDdYc3ZueWEyN3VkblVkNUpEVlMxLTRmanB1a3V3enBFUQ?oc=5",
-      "date": "2026-11-05",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 231
+      "count": 230
     },
     {
       "id": "greenpeace",
@@ -4044,7 +4044,7 @@
       "name": "Yayasan Konservasi Alam Nusantara (YKAN)",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 24
+      "count": 25
     },
     {
       "id": "wwf",
