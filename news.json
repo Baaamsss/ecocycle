@@ -1,7 +1,23 @@
 {
-  "checked_at": "2026-12-16T02:11:46+00:00",
-  "updated": "2026-12-16T02:11:46+00:00",
+  "checked_at": "2026-12-16T08:15:14+00:00",
+  "updated": "2026-12-16T08:15:14+00:00",
   "items": [
+    {
+      "title": "Procurement notices - Procurement YKAN",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZkF6YUVQTGlvSUsybmxDbkttY3ZEUWRYdFA1eURvd3RzWVNtOF8tZWlEMVc0VWZmX0ZFTlNTeVVmbk4tTVJvcTE4bEROZHl6WGJfdUpVNk1BNzdGa1FFS3c1LUdFNnNMRXk0R05CRTg4c29XczNNYmEzRlltSmJ2d3dFSVJ6cFNVRGEwa1ZydEI2U3ZBY3BuSE1RLW53Q2Y5bTZIaE5paDdLVi0yMk85VUdRdnNqX3U1YnoyMUVqeDYzQ2lFU2phV0xjTGJpTG8tVEFrdGgxMF9qdExENkxCRENFZl9PbDl3UXAtV0VEb1ZFb3ljZnhUZHFjN1FpNFNLUDVORzYxcHNEZ052bW4yRnpLdWlGejk3R19pQThXXzh0ME5kbkd5ZUZwODZ0aDg?oc=5",
+      "date": "2026-12-16",
+      "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
+      "source_id": "ykan",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "Livelihoods, Well-being and Sustainable Shrimp Farming in Indonesia: A Qualitative Study of Five Farmers in Banyuwangi",
+      "url": "https://konservasi-id.org/livelihoods-well-being-and-sustainable-shrimp-farming-in-indonesia-qualitative-study/",
+      "date": "2026-12-16",
+      "source": "Konservasi Indonesia",
+      "source_id": "konservasi",
+      "via": "RSS penerbit"
+    },
     {
       "title": "Yayasan Konservasi Alam Nusantara - Procurement YKAN",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMXhTdFIzanpNaTRFejJaRHNGaXV4dHZLLXFlYnpMaFRUcENqbWFmMjF5R1haTHI0bmdPTDFtSEZ2QklLa2dheDBpN3NmeUZJa0M0NFM2T0Q5aGZEOWx0VG56ZWJib1hhazQ0YU1YTlY5cWZWdmVpVl9Kbl95VzdENDJCX19CX3R5S0FOTWdvcXVCZHlkR0MtSFRJaUdhOWdGc3FjQkV5Zmk0QkFhSWE3YTBXWQ?oc=5",
@@ -635,14 +651,6 @@
       "via": "Google News RSS"
     },
     {
-      "title": "WALHI: Presiden Prabowo Harus Hentikan Percepatan PSEL - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWXdHVm9RR3VxRUFkd0VuLTgxQUVkUzl4dnJzNHR5aWZNNlNrekMtUk45VTg1N0JINkpCSTJtTFJKck1Nekg2WHl4STJmX3BNbXJSbGYtVms3aTQtQ1pUT0tjanNhQUdBZHVxSnBWUkZmbnE4dTB4R0J0ZjhKS05YOHIzZw?oc=5",
-      "date": "2026-12-07",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
-    },
-    {
       "title": "Karhutla 2026 di Areal Konsesi: Fakta, Pola Pembiaran, dan Agenda Penegakan Hukum - WALHI",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXpOZFJUdXR2Q0FkdGZITmJGa2NtSUcwLUI5OHQ3MXZLREZUN0FTV0xBNFV6Zk1ya0lSejZtOE9INWI2MXRTcXpaeXhteTRNQzJXdGJvRXBhazhqOVBIYWhTMXpMaUVpNkt3aDlvOWNVUkpsSE1MQ0xzcjdrMEs4b1VrWXNMS003WmxVR2N4eWN3YUN3ck1HMldSenJCazFTaWNJVg?oc=5",
       "date": "2026-12-07",
@@ -681,6 +689,14 @@
       "source": "Burung Indonesia",
       "source_id": "burung",
       "via": "RSS penerbit"
+    },
+    {
+      "title": "WALHI: Presiden Prabowo Harus Hentikan Percepatan PSEL - WALHI",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWXdHVm9RR3VxRUFkd0VuLTgxQUVkUzl4dnJzNHR5aWZNNlNrekMtUk45VTg1N0JINkpCSTJtTFJKck1Nekg2WHl4STJmX3BNbXJSbGYtVms3aTQtQ1pUT0tjanNhQUdBZHVxSnBWUkZmbnE4dTB4R0J0ZjhKS05YOHIzZw?oc=5",
+      "date": "2026-12-06",
+      "source": "WALHI / Friends of the Earth Indonesia",
+      "source_id": "walhi",
+      "via": "Google News RSS"
     },
     {
       "title": "WALHI: President Prabowo Must Halt the Acceleration of PSEL - WALHI",
@@ -1104,14 +1120,6 @@
       "date": "2026-12-02",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
       "source_id": "ykan",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "BOCC26_Southeast Asia_Bahasa.docx - Rainforest Action Network",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY3gwczF5WGloRmZDTEpnWHlVMVg5ZVE5cmhSVWFBYU1meGVHV0FIUlRySnliQ0dYR3hRczZQN19ranZnSmNaY2RqUUJNQjlBX0NzQ2hKb0dJMjMwQ0d6elVQYllNMzF0d0dJOGU3M0dFS0VTZjZyOExmV0V6aDczQVBqMTZiZExJZzFZaks2b0tGcUdYUEt5TW83ZnB2UlQ5RGktWlhXb0g1MWVCOWJjWFU0T2E?oc=5",
-      "date": "2026-12-02",
-      "source": "Rainforest Action Network (RAN)",
-      "source_id": "ran",
       "via": "Google News RSS"
     },
     {
@@ -3993,14 +4001,6 @@
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
       "source_id": "ykan",
       "via": "Google News RSS"
-    },
-    {
-      "title": "WALHI Visits the Attorney General’s Office to Report 47 Corporations Accused of Environmental Destruction and Alleged Corruption Involving Natural Resources - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcV9PVUEwNFMtNFZtRm43WUxiYVEzVWFMRHNrWFMwR2xKbkFEUHM2bVA3b3Jicm52OVlqNTkxZ3BIZ01aUUJwM0pCTmxlMWtpX29GUS1jM0sxcHFEX2NPVFI3ZXZ5aUUwbmpjdTFDRHN4M3pqV2YxS05mLTE5Wl93UDhCRnNGNWRKZ1p6SVVTZ3J2N0tPWkhOZ3p4ZVlQejRYdHhyblF6d29yRm1iRWh4cnpWdm4yVVRRX0R1VVZOMA?oc=5",
-      "date": "2026-11-05",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4023,7 +4023,7 @@
       "name": "WALHI / Friends of the Earth Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 116
+      "count": 115
     },
     {
       "id": "natgeo",
@@ -4044,7 +4044,7 @@
       "name": "Yayasan Konservasi Alam Nusantara (YKAN)",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 26
+      "count": 27
     },
     {
       "id": "wwf",
@@ -4079,7 +4079,7 @@
       "name": "Rainforest Action Network (RAN)",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 1
+      "count": 0
     },
     {
       "id": "bosf",
@@ -4100,7 +4100,7 @@
       "name": "Konservasi Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 29
+      "count": 30
     },
     {
       "id": "ci",
