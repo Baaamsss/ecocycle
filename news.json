@@ -1,7 +1,15 @@
 {
-  "checked_at": "2026-12-17T08:14:42+00:00",
-  "updated": "2026-12-17T08:14:42+00:00",
+  "checked_at": "2026-12-17T14:11:29+00:00",
+  "updated": "2026-12-17T14:11:29+00:00",
   "items": [
+    {
+      "title": "Yayasan Konservasi Alam Nusantara - Procurement YKAN",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTUVCeW5MVmdWRFBvTFFYY2lBYUcwV1hrMmxVdV90SVpHY3k0cEhVaHBzSXR1ZVc0YWNFc1QtbERsRExHWjl5Y2JSNkk5SGJwMnk4ZldYVFMyek5iYjdYSXBybDFqdnp0UzNFWnE2LXE3djFsTmR1djItY2ZBUFlTeUh1ZU9DYkpJS2hHZ29lRXdmU2JDZGNaWUszUWItajVhOFluaXRFZ1lxUlhGdDRDWmpaa0lMTDJMR0hENHlfbjJLSEN3eTlkeGQ3OA?oc=5",
+      "date": "2026-12-17",
+      "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
+      "source_id": "ykan",
+      "via": "Google News RSS"
+    },
     {
       "title": "Awik-Awik, Tradisi Warga Lombok Jaga Pesisir dan Hutan Mangrove - Mongabay.co.id",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ2x1cnBtVFZDNHNEQi1JNjRETUVBdUFSbGUybnZ2YTVvb2JZRXQtSVYtWGhyVER5bG1qeF9nQzY0Unl4MDhtdUZuMjBVeUN3RkZfWlgxbHktU2RpOGZ3M2Q4bWg5c2ZvcXJlN21STEVNdURvRHYwODRMTVROaHktUjJpd2RnaWtqemF1UUpmc0tLNGxTOTBOYlZ2YTZxQQ?oc=5",
@@ -3993,22 +4001,14 @@
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
       "via": "Google News RSS"
-    },
-    {
-      "title": "Merawat Masa Depan Alam di Festival Kehati Sangihe 2026",
-      "url": "https://burung.org/merawat-masa-depan-alam-di-festival-kehati-sangihe-2026/",
-      "date": "2026-11-09",
-      "source": "Burung Indonesia",
-      "source_id": "burung",
-      "via": "RSS penerbit"
     }
   ],
   "status": [
     {
       "id": "mongabay",
       "name": "Mongabay Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 235
     },
     {
@@ -4021,8 +4021,8 @@
     {
       "id": "walhi",
       "name": "WALHI / Friends of the Earth Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 113
     },
     {
@@ -4044,13 +4044,13 @@
       "name": "Yayasan Konservasi Alam Nusantara (YKAN)",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 28
+      "count": 29
     },
     {
       "id": "wwf",
       "name": "WWF Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 18
     },
     {
@@ -4058,7 +4058,7 @@
       "name": "Burung Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 17
+      "count": 16
     },
     {
       "id": "wcs",
