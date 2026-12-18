@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-18T14:06:15+00:00",
-  "updated": "2026-12-18T14:06:15+00:00",
+  "checked_at": "2026-12-18T19:57:14+00:00",
+  "updated": "2026-12-18T19:57:14+00:00",
   "items": [
     {
       "title": "YOUTH PLASTIC ACTION FESTIVAL JADI MOMENTUM AKSI ANAK MUDA UNTUK ATASI PERMASALAHAN SAMPAH DARI SUMBERNYA - WWF-INDONESIA",
@@ -13,6 +13,14 @@
     {
       "title": "Sapariah Saturi - Mongabay.co.id",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fQ1pkRnBROGxza1RPZVRKT1VYdGFMdjBHeFlQVDA1ZEYtTzYySnpXdTF4Ti1VLW5NWnlIQmpmU0ZhTGEwdXNHZGFNa0Vfb1ppenhjNk9EX2dzTVhnZDhraXN6TDdBZw?oc=5",
+      "date": "2026-12-18",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "bencana Archives - Page 30 of 30 - Mongabay.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rNzY2MFhWSEFDVTRUVkNjY1V2TkZMTXNmdC10dW1hN3ptR1hhZUN3XzJOR183ZFcyM0dYNFU4YjMxMnRueXBkbzFmbE1MSHJjZFhUc1dn?oc=5",
       "date": "2026-12-18",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
@@ -1523,7 +1531,7 @@
       "via": "Google News RSS"
     },
     {
-      "title": "National Sawu Sea Marine Conservation Area Deploys AI to Monitor Marine Life - Yayasan Konservasi Alam Nusantara (YKAN)",
+      "title": "National Sawu Sea Marine Conservation Area Deploys AI to Monitor Marine Life - Yayasan Konservasi Alam Nusantara",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlIzOVVWY2VzaHl6REFzYjVxNkluY2VUV2F4NTVnNVhWUFZUOGl5Y091TVVIOV9DZ2Z5cnhsWjFwOXNpdUlDNlZ0R010WldoQVlnbnBDVHJPcjU3REhsemdzelVFOGZpMEZKT2lFaVhfQVl1cTZYTU1nMS05WUFfZmc4c1pYUEhMVkVOcmxWa1RlNWZiSTc2ZDl1ejQ?oc=5",
       "date": "2026-12-01",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
@@ -3993,14 +4001,6 @@
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
       "via": "Google News RSS"
-    },
-    {
-      "title": "DARI HULU KE HILIR: MENGUPAS TATA KELOLA KOMODITAS BERKELANJUTAN BERSAMA WWF-INDONESIA DI ECOCAMPUS TALK UNPAD - WWF-INDONESIA",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0xtRXVCai14TVZTa290Z1czS0VCWmdzZ1Fvel9nZmdRMktYTUM0TERHSk02d25YTE1xcl84LUdtSFZHa1BlMnA0RTBvLWNieUZYb2VLajUxRXljUFZZWE5qVjA4UkhZX3BtMUdXdmJEZ09uMGtXUTVyYTgxZG42UEVfWmQyM0lZdHFvWUtjaWNIdWR1T01WZk1oWFRRUm1MVEVpVUJJLTJKcGRLdlk3WVhHTXlLRE5nZnNMYXp1Y083aXh0ajl1c1BNZlN2UFdHaGc?oc=5",
-      "date": "2026-11-10",
-      "source": "WWF Indonesia",
-      "source_id": "wwf",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 238
+      "count": 239
     },
     {
       "id": "greenpeace",
@@ -4042,8 +4042,8 @@
     {
       "id": "ykan",
       "name": "Yayasan Konservasi Alam Nusantara (YKAN)",
-      "mode": "unavailable",
-      "label": "Belum dapat diperbarui otomatis",
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
       "count": 29
     },
     {
@@ -4051,7 +4051,7 @@
       "name": "WWF Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 20
+      "count": 19
     },
     {
       "id": "burung",
@@ -4063,8 +4063,8 @@
     {
       "id": "wcs",
       "name": "Wildlife Conservation Society (WCS) Indonesia",
-      "mode": "unavailable",
-      "label": "Belum dapat diperbarui otomatis",
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
       "count": 1
     },
     {
@@ -4084,8 +4084,8 @@
     {
       "id": "bosf",
       "name": "Borneo Orangutan Survival Foundation (BOSF)",
-      "mode": "unavailable",
-      "label": "Belum dapat diperbarui otomatis",
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
       "count": 6
     },
     {
