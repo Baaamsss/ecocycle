@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-19T13:53:22+00:00",
-  "updated": "2026-12-19T13:53:22+00:00",
+  "checked_at": "2026-12-19T19:48:44+00:00",
+  "updated": "2026-12-19T19:48:44+00:00",
   "items": [
     {
       "title": "Pangan Mahal - WALHI",
@@ -35,8 +35,24 @@
       "via": "Google News RSS"
     },
     {
+      "title": "Hari HAM 2026 - WALHI",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KWjhyd1RxWFFsUm8xRzgyeEIxaXRNR1VrU1hBRV9OTW5sWDdNOUZMSWo0T2ZTTUZQbC1YR1VyQTdFV090TDY0UWlfelMyd0g1Mkc0?oc=5",
+      "date": "2026-12-19",
+      "source": "WALHI / Friends of the Earth Indonesia",
+      "source_id": "walhi",
+      "via": "Google News RSS"
+    },
+    {
       "title": "Irfan Maulana Archives - Page 8 of 8 - Mongabay.co.id",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wMjBuQlJGTTR4bjhwZ1c2R2I1UHpaMXJjWTdHMjRIalMtUGtvdm5zdkhDd2VLaVJnLVFNWnNGQ1JHUXdjd2l2V1hUaHMzYnhnZ0tJUk1ldG4wNC0tWmt6dg?oc=5",
+      "date": "2026-12-19",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "Gaboon Viper, Ular Bertaring 5 Sentimeter yang Menyamar sebagai Daun Kering di Hutan - Mongabay.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYXFmVFloWlVleXFPVVRzSTRjb0FuR1pqS3VHTnA5VFlaOUNzRkYtcjlEWE1WOTRyOG9sbXpDeHFsOWVpRWtxc1lPVVppUGRVQ2lHVnlQcm1sZ3JsSDl2aHFQY0xmZVREMXhqS3kzSk1VZHdQNXJlckhhY0Y5X0J0VnRoZG9qX2lpVHQ1SXRfZDc5ejFQTkl2MDFlUjNrZU9WbG83bEM5UFdISHo4YW9zOWo1bFZqNFJYUFE?oc=5",
       "date": "2026-12-19",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
@@ -3985,22 +4001,6 @@
       "source": "WALHI / Friends of the Earth Indonesia",
       "source_id": "walhi",
       "via": "Google News RSS"
-    },
-    {
-      "title": "WALHI and Community Representatives Stage a Protest at Astra International’s Headquarters in London - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaHIzdEhpbExxV01GUXBMUFhqOHMtYk1zZnZyVXB4QWpjQjVra0R4WTNYblJqT1FIQXg3UjNpbWJJSW9teGJoRlRMT1BieGFtRkFnVWFLUkRISFZ3SjhkRS1UVmV1SmRQb3hHVmtBTWFiTGJnVU55dFFWS1FiWkxRTmZFajcyYnJZY2VObTItWkVDQjFlbUMyMm1qMkdNaEZISE9IZUVmd2lVSFY1N1N5ME5vT0JYRWc0dmZiNGZWck1iZw?oc=5",
-      "date": "2026-11-12",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "Press Release from WALHI Papua’s Regional Executive: Papua Is Our Home! - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTWx3RUVLd2RQdUt0TmJ4N2FsS1dlWHJrSFE5d2JMVFlXRzhVZDJ1REZqd3hTeG9oTGp3cUd3TUlkbk12RXo2TjNpeXJkTkpIRGRqcy10cm5UWXQwWUNsQ3pkZmVmc0UyMUNWUng2RldtSGJwcnlwckpVUGRSWHpXMXlpcm5IZXozbXZKYm11WTdVc1AyaHF4Y3Ywb1Q3QQ?oc=5",
-      "date": "2026-11-12",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 241
+      "count": 242
     },
     {
       "id": "greenpeace",
@@ -4023,7 +4023,7 @@
       "name": "WALHI / Friends of the Earth Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 99
+      "count": 98
     },
     {
       "id": "natgeo",
