@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-23T19:38:11+00:00",
-  "updated": "2026-12-23T19:38:11+00:00",
+  "checked_at": "2026-12-24T07:29:54+00:00",
+  "updated": "2026-12-24T07:29:54+00:00",
   "items": [
     {
       "title": "Melalui Program SOMACORE, YKAN Dukung Penguatan Ekonomi dan Kepemimpinan Perempuan Pesisir di Berau - Yayasan Konservasi Alam Nusantara (YKAN)",
@@ -59,6 +59,14 @@
       "via": "Google News RSS"
     },
     {
+      "title": "Nasib Warga di Sekitar PLTP Sorik Marapi - Mongabay.co.id",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjJYenA0ZENLOF94NUs0ZU5Yc0pETEVsVlhyQy1kYnphWVN0QWpaSU1GdHltS1NOY1hFUW9uM2ZOanptTDZzbC0xM1dOZzdzOWpFRmY2T0lESUNJVW1vbXNQRV9Gck1TeUxCMWkxQzNURnBxY0VNeExva05FRE8waA?oc=5",
+      "date": "2026-12-23",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "Google News RSS"
+    },
+    {
       "title": "Administration Officer",
       "url": "https://konservasi-id.org/administration-officer/",
       "date": "2026-12-23",
@@ -77,6 +85,14 @@
     {
       "title": "PEMERIKSAAN KESEHATAN ORANGUTAN DI SAMBOJA LESTARI - Borneo Orangutan Survival",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEVQbEt4ck5PVUVIbVA1dFFwTVJ2MnVESjhMZXk5aTRJNkh4V3VuaXpKdHdMdmpaQ1dkeG14RGxrbWZfUGNjVnZobFNTdDlJVHZqOVFFNEZXZkxSVHJjZzI3NVoxWXVCb2NGVTNsVVRpYzF5SnZyaVA0OG85Z1RzbkIxeXVtTDVj?oc=5",
+      "date": "2026-12-23",
+      "source": "Borneo Orangutan Survival Foundation (BOSF)",
+      "source_id": "bosf",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "BKSDA Kalteng dan Yayasan BOS Berduka Atas Wafatnya Novita - Borneo Orangutan Survival",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRl9ic09MWFRJUFNYbG5aUGg1YWpYcGJTaEI2VENHS0dUMlFOZlBDNm54a2QxREtTUmdWNVZqQXAxVDV5VFY5QXlkUktQNV9hNU0wRm5RNzg2bEtoZ0N4T0xuMGxTTnBLNHkyRWJhWTFrM3huMnAxODBDQmpCQjdvdFJMQUloNE9wcmYySy13b3hEQQ?oc=5",
       "date": "2026-12-23",
       "source": "Borneo Orangutan Survival Foundation (BOSF)",
       "source_id": "bosf",
@@ -3985,22 +4001,6 @@
       "source": "Burung Indonesia",
       "source_id": "burung",
       "via": "Google News RSS"
-    },
-    {
-      "title": "TNBBBR Sambut Tujuh Kandidat Pelepasliaran ke-48 - Borneo Orangutan Survival Foundation",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTlRTSUVZUUhwZGhhVG9LMHdab0hsUlhaQlpCZV9JN1VNZmRTLWJEY0pIa2NJS0pSR3FYWldPY2pnS0NMZDVqa3AwcXNPVUxSd0NiM3F3VWpBTGZFVlAzeGlJajZkeDhaSEsxVnRBNElDQzFFa3l6SHowcG5VRHdma3pzdw?oc=5",
-      "date": "2026-11-18",
-      "source": "Borneo Orangutan Survival Foundation (BOSF)",
-      "source_id": "bosf",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "Zara dwie wijaya - Biodiversity Warriors",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TNVIxTVVPc2h6Uzd5b0dROXlkaklFR0ltbHBiLW1fMVpBRHl0ZDZPM0FuQmNsZFZmQ1NQV3JTZ0RJZXA4V3pIWEZtbThLM2tZdlU1TTl1dkxDdGZjcFBVRUxCM2N0QU42X1RkbVVva3NaVHF2?oc=5",
-      "date": "2026-11-17",
-      "source": "Yayasan KEHATI",
-      "source_id": "kehati",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 252
+      "count": 253
     },
     {
       "id": "greenpeace",
@@ -4037,7 +4037,7 @@
       "name": "Yayasan KEHATI",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 18
+      "count": 17
     },
     {
       "id": "ykan",
