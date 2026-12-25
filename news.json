@@ -1,7 +1,15 @@
 {
-  "checked_at": "2026-12-25T07:44:30+00:00",
-  "updated": "2026-12-25T07:44:30+00:00",
+  "checked_at": "2026-12-25T19:22:25+00:00",
+  "updated": "2026-12-25T19:22:25+00:00",
   "items": [
+    {
+      "title": "Johan Djamanmona Archives - Mongabay.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTDJJZnBFbEtsZnFhdDRuUlVSLU0tTU5OZFFja3pmSFFZR19MMzl4SUNEd2g3ZnhHZ05idjVyQlhEa0pEMGhsLXhSRmphNGE2c09tVUZIUmV5UVE?oc=5",
+      "date": "2026-12-25",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "Google News RSS"
+    },
     {
       "title": "Biawak di Permukiman, Ditakuti Warga tetapi Memangsa Ular dan Tikus - Mongabay.co.id",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUWt0bThFeFNhSzIzY2llMnFzbDJhOFV5TXg2Vk5iaDhZRG0yR2c2OTZyaWJ0N3pKeWNMSHpMM19DX0pjbXJobTdydEx0LU5CRjhDdWppLUJqWmJxaXZUdHg3N0xYZkd4NzE4bVpoaUpDZ3ZpM292M3lsOEM2Qmt5ZG9qR3IwWlp4dFd4Nkdzd2tpYlZ5UDQwWlJuSTNWb0FBMXo4?oc=5",
@@ -3993,14 +4001,6 @@
       "source": "WALHI / Friends of the Earth Indonesia",
       "source_id": "walhi",
       "via": "Google News RSS"
-    },
-    {
-      "title": "pemindahan badak Jawa - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HamttR1M0b1B4TWVRanFMa0xldm14eDBsWW9nbVJMNmlQRkVkZDhuWXhUamNqZDQ1ZFpwazFNV0RMcFpUb0IzdF9XakVLQzdfU3dWaUw1bEdpOWYyamc?oc=5",
-      "date": "2026-11-18",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 254
+      "count": 255
     },
     {
       "id": "greenpeace",
@@ -4023,7 +4023,7 @@
       "name": "WALHI / Friends of the Earth Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 76
+      "count": 75
     },
     {
       "id": "natgeo",
@@ -4042,8 +4042,8 @@
     {
       "id": "ykan",
       "name": "Yayasan Konservasi Alam Nusantara (YKAN)",
-      "mode": "unavailable",
-      "label": "Belum dapat diperbarui otomatis",
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
       "count": 33
     },
     {
@@ -4056,8 +4056,8 @@
     {
       "id": "burung",
       "name": "Burung Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "publisher_rss",
+      "label": "RSS penerbit",
       "count": 19
     },
     {
