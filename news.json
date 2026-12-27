@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T18:31:20+00:00",
+  "checked_at": "2026-12-27T22:57:57+00:00",
   "updated": "2026-12-27T18:31:20+00:00",
   "items": [
     {
@@ -4056,8 +4056,8 @@
     {
       "id": "burung",
       "name": "Burung Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "publisher_rss",
+      "label": "RSS penerbit",
       "count": 17
     },
     {
