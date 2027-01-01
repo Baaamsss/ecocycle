@@ -1,13 +1,37 @@
 {
-  "checked_at": "2026-12-31T20:35:52+00:00",
-  "updated": "2026-12-31T20:35:52+00:00",
+  "checked_at": "2027-01-01T08:31:41+00:00",
+  "updated": "2027-01-01T08:31:41+00:00",
   "items": [
+    {
+      "title": "Masa Depan Orangutan Sumatera di Hutan Jantho",
+      "url": "https://mongabay.co.id/video/2027/01/masa-depan-orangutan-sumatera-di-hutan-jantho/",
+      "date": "2027-01-01",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Kodok “Gunung Berapi”, Ternyata Garis Keturunannya Lebih Tua daripada Gunungnya",
+      "url": "https://mongabay.co.id/2027/01/01/kodok-gunung-berapi-ternyata-garis-keturunannya-lebih-tua-daripada-gunungnya/",
+      "date": "2027-01-01",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
     {
       "title": "Saat Musim Kawin, Katak Betina Pura-pura Mati Hindari Jantan - Mongabay.co.id",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXlRWmRibnc4ZnNhcHpqNEF6MTVvVmFUaGdSSFhEM0lHVEJtM3pMdlplVXYxYVJFTlZjMDg3dXNNTkREOFZlTmxsYlZQTk9rWEJSRjV1czJzUGliVGVqTWhTZVFXeV85S2JlVFFJNjI4WDVHWC1HY1IxeVgyVVl0WUNFdTlDaWszZ1NxTDZ1SjlHZTNvWVEyWF9R?oc=5",
       "date": "2026-12-31",
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "PONY, TERKINI - Borneo Orangutan Survival",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vRFRSemRQRFNvQ3lMS3gxNWtZbTB3Sjd5TFR2SW43eU1NS3E5bmxHRkFKaFhUTHFZUzlkNjh6ZDRudFdTZUZFNkpYc3BmRVpOUk91LVJyYnM?oc=5",
+      "date": "2026-12-31",
+      "source": "Borneo Orangutan Survival Foundation (BOSF)",
+      "source_id": "bosf",
       "via": "Google News RSS"
     },
     {
@@ -3977,39 +4001,15 @@
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
       "via": "RSS penerbit"
-    },
-    {
-      "title": "Bagaimana Perubahan Sosial Masyarakat Tobelo Dalam Dari Kacamata Antropolog Selama Dua Dekade?",
-      "url": "https://mongabay.co.id/short-article/2026/11/bagaimana-perubahan-sosial-masyarakat-tobelo-dalam-dari-kacamata-antropolog-selama-dua-dekade/",
-      "date": "2026-11-23",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "Rumah Bambu jadi Bangunan Tahan Gempa di Flores",
-      "url": "https://mongabay.co.id/2026/11/23/rumah-bambu-jadi-bangunan-tahan-gempa-di-flores/",
-      "date": "2026-11-23",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "Bagaimana Perubahan Sosial Masyarakat Tobelo Dalam Dari Kacamata Antropolog Selama Dua Dekade? - Mongabay.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd2piWDRRVGhjSlNOYUVlT0lIb1hsb2pfTWxpNFNUS00xME01RE9GTjhQME91U2Q1dkhrRXZvam8xVExhSDBvQkxBYWtGM09tdy1DSEd5S0kweVdieXdRUVV3U05od2FKZlJvWm93QU9mSlNWV3dISEtUMGM0NldsVVM4LWF3bE5sdkRPb2RzdlBPNnVocmYxMURZdnNFeVZZaFBqSFdjSkkyRS0tang4eXdlbTBPQnFVemNHd0NLUEtpRUh5eVd6cjVzOA?oc=5",
-      "date": "2026-11-23",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "Google News RSS"
     }
   ],
   "status": [
     {
       "id": "mongabay",
       "name": "Mongabay Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
-      "count": 270
+      "mode": "publisher_rss",
+      "label": "RSS penerbit",
+      "count": 269
     },
     {
       "id": "greenpeace",
@@ -4021,8 +4021,8 @@
     {
       "id": "walhi",
       "name": "WALHI / Friends of the Earth Indonesia",
-      "mode": "google_news",
-      "label": "Google News RSS (pencarian situs)",
+      "mode": "unavailable",
+      "label": "Belum dapat diperbarui otomatis",
       "count": 68
     },
     {
@@ -4086,7 +4086,7 @@
       "name": "Borneo Orangutan Survival Foundation (BOSF)",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 8
+      "count": 9
     },
     {
       "id": "wetlands",
