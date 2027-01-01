@@ -1,7 +1,23 @@
 {
-  "checked_at": "2027-01-01T08:31:41+00:00",
-  "updated": "2027-01-01T08:31:41+00:00",
+  "checked_at": "2027-01-01T20:55:00+00:00",
+  "updated": "2027-01-01T20:55:00+00:00",
   "items": [
+    {
+      "title": "Request for Information - WWF-INDONESIA",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKM0U1MUV2d3NpMWNjb3FRVmt5MWNzbThjcllDOE5HZ21OdXA0WEgyYlVxY0V6dWhKQmRjVnF2SjZvVVNnYTgyTDAzU2ZXZ2FnM3hSZUZCcHFjZw?oc=5",
+      "date": "2027-01-01",
+      "source": "WWF Indonesia",
+      "source_id": "wwf",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "Search: Tribun - WALHI",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUThPZjdLRGlNMWVDeE9YT1BySDJaUkxDNzRFWWFVZFpRbElPRzNsbU5mN2tvMlkyWnFmVENVTm5KZTVqUmxsaGFSbE9HY2x5WTFRZlBGOEtoaEZMWXlYandnQ0NvbTdWRmJVYVhORlpfVXd4WUEtWTh4eXlDWUlMSnhlaEdkU254Y3Fj?oc=5",
+      "date": "2027-01-01",
+      "source": "WALHI / Friends of the Earth Indonesia",
+      "source_id": "walhi",
+      "via": "Google News RSS"
+    },
     {
       "title": "Masa Depan Orangutan Sumatera di Hutan Jantho",
       "url": "https://mongabay.co.id/video/2027/01/masa-depan-orangutan-sumatera-di-hutan-jantho/",
@@ -17,6 +33,30 @@
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
       "via": "RSS penerbit"
+    },
+    {
+      "title": "Ada Puluhan Jenis di Indonesia, Apa Istimewanya Kantong Semar?",
+      "url": "https://mongabay.co.id/2027/01/01/ada-puluhan-jenis-di-indonesia-apa-istimewanya-kantong-semar/",
+      "date": "2027-01-01",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Nasib Orangutan Kalimantan Pasca Kebakaran Hutan dan Lahan",
+      "url": "https://mongabay.co.id/2027/01/01/nasib-orangutan-kalimantan-pasca-kebakaran-hutan-dan-lahan/",
+      "date": "2027-01-01",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "Godzilla El Niño: Drought and the Threat of a Food Crisis - WALHI",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmVwQXZoNWx3LU05QlNqcWJ3T3RTcWJVN0pZN3V5T2M2cVFMNEFxNTZoNV8tdmFCY0FrRGZZdVQ5M2xFS0tqSngxUWc5ajlZMzNORHpzTDJrQm0wRjN2Uk5scmxXWTBwSVY5UGwxSE5LQ2gzT1N5dl9JOXFvZnNYa0t0LTRXLU0?oc=5",
+      "date": "2026-12-31",
+      "source": "WALHI / Friends of the Earth Indonesia",
+      "source_id": "walhi",
+      "via": "Google News RSS"
     },
     {
       "title": "Saat Musim Kawin, Katak Betina Pura-pura Mati Hindari Jantan - Mongabay.co.id",
@@ -1619,14 +1659,6 @@
       "via": "RSS penerbit"
     },
     {
-      "title": "Godzilla El Niño: Drought and the Threat of a Food Crisis - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmVwQXZoNWx3LU05QlNqcWJ3T3RTcWJVN0pZN3V5T2M2cVFMNEFxNTZoNV8tdmFCY0FrRGZZdVQ5M2xFS0tqSngxUWc5ajlZMzNORHpzTDJrQm0wRjN2Uk5scmxXWTBwSVY5UGwxSE5LQ2gzT1N5dl9JOXFvZnNYa0t0LTRXLU0?oc=5",
-      "date": "2026-12-13",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
-    },
-    {
       "title": "Clean Air Day 2026: Residents Won in Court—When Will They Win Clean Air? - WALHI",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUW9JUnVVYXoyUE5mc3VvWGxsTTR4RncxQWk5YjV4dmlGQ1BPZzFRS09KSEo5VHpwTmQtTl9WV0s3RzNCd3hjemRYUXVmYlp5ZDdLWHRCMXNyTXNXRGxJd3ExcWJZYldvelBsT2RIWlJIalZKaFdQWFNZUndyY1NUV3A0bU9Sb2Y2M3F6MWE1dEQ3UG1vNmpfTWZYZlB4cms?oc=5",
       "date": "2026-12-13",
@@ -2371,6 +2403,14 @@
       "via": "Google News RSS"
     },
     {
+      "title": "RFP Tingkat Magister - Wildlife Conservation Society",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcm94eEkyOFFaeXk4SS1DZk5KX2UzQklLek1ZWXJmek5KMTlmcjZ1LTRGbUxGM0dxbHExdnJrd0xaUGxBZHZSLTlEY2s0NTU0bjhGaHpZYXEyV2p4eHVmVlY0ZF91blVNM2hTbVZpLW05YlM5QUY5c2JFenAzck5UaVpaa3BKWEtIeWhoNTMzSHN5amFIaVB4LTJPb3hBUQ?oc=5",
+      "date": "2026-12-04",
+      "source": "Wildlife Conservation Society (WCS) Indonesia",
+      "source_id": "wcs",
+      "via": "Google News RSS"
+    },
+    {
       "title": "perluasan kawasan tebu, jagung, dan ubi - WALHI",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82dG9GeWtISWVOazlkX2hraEpDTTVpTmtRU0xXLXRyazNVeTZLd2VuRXNHMlJ5UmZMSHZMaDBQWGdLTzc3ZHk4VG5xSlk3QzF3aU9BUXY1TTBITWJ3WmVsSVlLcTNzMGNzWEQwOXdBZFV5Szg?oc=5",
       "date": "2026-12-04",
@@ -2573,6 +2613,14 @@
     {
       "title": "The Mataloko Geothermal Conflict: A Recurring Pattern Under the Guise of an Energy Transition without Ecological Restoration - WALHI",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWVVta2s2SGNUZ0ZQcEpjeE5fMHVGRGdlTWRxUEVSQ3lyMzdHWHVOckN6U2dSb1pzTGQtNVVBMEVJcWN6LWhRWjkxTi1PWHpjQVM2SmRydF9tYy1RMVBOR3RzRmIyMThKSUlHWmRIenJOUzdqbnNFeEhHWlVRREZpRVozOTZsaVNvQnVOSl9oOGNJbVZCZ19iZTF6WDFxbHYwRGdJdlJMY2JfdkNLWThqbmh3b1VxTll3a2hQcg?oc=5",
+      "date": "2026-12-03",
+      "source": "WALHI / Friends of the Earth Indonesia",
+      "source_id": "walhi",
+      "via": "Google News RSS"
+    },
+    {
+      "title": "Hentikan Kekerasan Rasial terhadap Bangsa Papua: Usut Tuntas Penyerangan Asrama Mahasiswa Papua di Kendari, Sulawesi Tenggara - WALHI",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX3pwQ3RNNkRKWXFIQWFobkJISEh0UjlCYXpVSVNnRzdqUVBmWUg2aVlPR0tKalZZLW5qRHVBazhRS0NQeTczd3FrRXVuV19NXzQwY0RUVnRmUnNCdnk0aXc4aF9va0w0YnZORzZYRGlEMHdIMjd0ck1QY3NOek8yWV80UnVULVBqM0hZLW9sTEdnMzNwVGs3Y0FHRlJuN0N2VERvMFAzeFFKbElpZWF4Vkc1ek9SZG1mTHZ6d21Kd2c2bHE2RS1HUzU1OHFrWUZTSjhXbW55REFrcmk1ejA4dw?oc=5",
       "date": "2026-12-03",
       "source": "WALHI / Friends of the Earth Indonesia",
       "source_id": "walhi",
@@ -2824,14 +2872,6 @@
       "date": "2026-12-01",
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
       "source_id": "ykan",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "Hentikan Kekerasan Rasial terhadap Bangsa Papua: Usut Tuntas Penyerangan Asrama Mahasiswa Papua di Kendari, Sulawesi Tenggara - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX3pwQ3RNNkRKWXFIQWFobkJISEh0UjlCYXpVSVNnRzdqUVBmWUg2aVlPR0tKalZZLW5qRHVBazhRS0NQeTczd3FrRXVuV19NXzQwY0RUVnRmUnNCdnk0aXc4aF9va0w0YnZORzZYRGlEMHdIMjd0ck1QY3NOek8yWV80UnVULVBqM0hZLW9sTEdnMzNwVGs3Y0FHRlJuN0N2VERvMFAzeFFKbElpZWF4Vkc1ek9SZG1mTHZ6d21Kd2c2bHE2RS1HUzU1OHFrWUZTSjhXbW55REFrcmk1ejA4dw?oc=5",
-      "date": "2026-12-01",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
       "via": "Google News RSS"
     },
     {
@@ -3961,46 +4001,6 @@
       "source": "Yayasan Konservasi Alam Nusantara (YKAN)",
       "source_id": "ykan",
       "via": "Google News RSS"
-    },
-    {
-      "title": "SOCIAL IMPACT DAY BM 400 CIBUBUR: MENDUKUNG UPAYA PELESTARIAN ALAM BERSAMA PANDA MOBILE - WWF-INDONESIA",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdU1QN1FhTzNWVHBlaTVEaXpUY1o2MWdfZ1VSS1dfdFN2ZUFtdnVrQW1va3Y0QXJwVE1WN0E5M0JuTDRaLVJLV1RJZ0lEYnIyYUE0dnowd2dUUjE2TXpyUFVTMlhPOXhDb2tyY3BnY2JJakdZQVpmVFd4TkZwYkwxR3h6dFhYRENybWhGNWhtRHlCUjJqeU54QjhkcEo5c3ZYWnlFMEhOUG5kSVdQWU92dDhjcw?oc=5",
-      "date": "2026-11-23",
-      "source": "WWF Indonesia",
-      "source_id": "wwf",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "Janji Turunkan Metana di Antalya, Api di 61 TPA: WALHI Nilai Indonesia Belum Maksimal Urus Sampahnya Sendiri - WALHI",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTGF1ejRRMmVZZjlTTVNyU0VwbzM5enczV25CUURYWGlTX3dMeThQS0o5WTdOek5sUm5zMmhlZXc5d0hwX28wczk1SmNHLVhNY1RYdndGNVV0akxwblIyZkhESmhkUXVXdkFLbXhoS1BLbWtLZ1dGNy02c3l1cmxJbTdaTmdabnp2RWJfTV9RLVFBc1FkT25ydWszczh0VkU0RXA5M0dMSHhSWkI4RTJaanVSRUJueV92RnhxZHd1clNNOWlkQlc3TU9n?oc=5",
-      "date": "2026-11-23",
-      "source": "WALHI / Friends of the Earth Indonesia",
-      "source_id": "walhi",
-      "via": "Google News RSS"
-    },
-    {
-      "title": "Trenggiling Masuk Pemukiman di Banjarbaru, Korban Karhutla?",
-      "url": "https://mongabay.co.id/2026/11/23/trenggiling-masuk-pemukiman-di-banjarbaru-korban-karhutla/",
-      "date": "2026-11-23",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "Opini: Badak Jawa dan Wacana Rumah Kedua",
-      "url": "https://mongabay.co.id/2026/11/23/opini-badak-jawa-dan-wacana-rumah-kedua/",
-      "date": "2026-11-23",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "7 Fakta Menarik Orangutan Tapanuli yang Penting Kita Ketahui",
-      "url": "https://mongabay.co.id/2026/11/23/7-fakta-menarik-orangutan-tapanuli-yang-penting-kita-ketahui/",
-      "date": "2026-11-23",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "RSS penerbit"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 269
+      "count": 268
     },
     {
       "id": "greenpeace",
@@ -4021,8 +4021,8 @@
     {
       "id": "walhi",
       "name": "WALHI / Friends of the Earth Indonesia",
-      "mode": "unavailable",
-      "label": "Belum dapat diperbarui otomatis",
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
       "count": 68
     },
     {
@@ -4056,8 +4056,8 @@
     {
       "id": "burung",
       "name": "Burung Indonesia",
-      "mode": "publisher_rss",
-      "label": "RSS penerbit",
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
       "count": 14
     },
     {
@@ -4065,7 +4065,7 @@
       "name": "Wildlife Conservation Society (WCS) Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 1
+      "count": 2
     },
     {
       "id": "tnc",
