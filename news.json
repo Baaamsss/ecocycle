@@ -1,6 +1,6 @@
 {
-  "checked_at": "2027-01-02T07:50:05+00:00",
-  "updated": "2027-01-02T07:50:05+00:00",
+  "checked_at": "2027-01-02T18:59:19+00:00",
+  "updated": "2027-01-02T18:59:19+00:00",
   "items": [
     {
       "title": "Bukan Koin atau Kerang, Inilah Hewan Laut Bernama Dolar Pasir",
@@ -25,6 +25,22 @@
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
       "via": "RSS penerbit"
+    },
+    {
+      "title": "Melihat Penangkaran ‘Bunga Abadi’ Edelweis di Bogor",
+      "url": "https://mongabay.co.id/2027/01/02/melihat-penangkaran-bunga-abadi-edelweis-di-bogor/",
+      "date": "2027-01-02",
+      "source": "Mongabay Indonesia",
+      "source_id": "mongabay",
+      "via": "RSS penerbit"
+    },
+    {
+      "title": "There are no upcoming events. - burung.org",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0NFdXNTR3MFBiZEtJcU1EQ0JfSVVHaHVScU9rRU50U0podGtRSUxBeGVqM0NUdlpHelFUdTJNSk5iejVWcmdNdVFTd3d4Zw?oc=5",
+      "date": "2027-01-02",
+      "source": "Burung Indonesia",
+      "source_id": "burung",
+      "via": "Google News RSS"
     },
     {
       "title": "Request for Information - WWF-INDONESIA",
@@ -2267,6 +2283,14 @@
       "via": "Google News RSS"
     },
     {
+      "title": "Kemitraan Multipihak Perkuat Kapasitas dan Produktivitas Petani Karet di Kuantan Singingi - WWF-INDONESIA",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWtGWFNEeHNwVTRZTE9nNW5RQnNVYmRGZDk0WXdmSEZjWkExMS1GbE5aYXF4OHlCUVpseWltVVpRNGdmM3lLdUtZSVB5MEd3ZlVvazRjandtaDY0eHprOWZsRmx3aXJEQ2NSUzJYbl9RUFpTcTZUZk1EWVR4RFNYd281U21RU3pCVnFKZ1dpWHdqYmM4cEhMemQzOTgybWZDVHNvOTdNdw?oc=5",
+      "date": "2026-12-07",
+      "source": "WWF Indonesia",
+      "source_id": "wwf",
+      "via": "Google News RSS"
+    },
+    {
       "title": "WALHI dan AMAN Intervensi Uji Materiil UU PPLH: Karhutla Bukan Disebabkan Praktik Perladangan Tradisional, tetapi Buruknya Tata Kelola Lahan - WALHI",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQlE5NXpTUzB4WGZ0cmY0SWx6TXdWVWJ5emstTGVHQlRxLThuUFl2YWtHcG5IN2tvSnJvSXNNZGRuWDFvQlNFSWoweFpzN0JPd1h2NHZ2aURYZWYxMzlyWWZrZEtscm1HYmNMZUJ4blpwemF5aDM1S2RTYUk5RzEyNmk5a1Q5TDJrNkFXV2E2YlhxNGFxVWY1Vlg4R0IzRmZVNlpobl9VWlZERFFycHBVcE5haWtsWUxiakNUQk1NVDh5YWJWOXR6cnN6cGNJZTZ6QWFBVW1aSnVvSDlqYVJ5MFBhaDZuX2FaUy0yQmZrTWVfR01N?oc=5",
       "date": "2026-12-07",
@@ -3977,30 +4001,6 @@
       "source": "Mongabay Indonesia",
       "source_id": "mongabay",
       "via": "RSS penerbit"
-    },
-    {
-      "title": "Sains Ungkap Dua Sisi Berbeda Upas, Tumbuhan yang Dijuluki Pohon Kematian dari Jawa",
-      "url": "https://mongabay.co.id/2026/11/24/sains-ungkap-dua-sisi-berbeda-upas-tumbuhan-yang-dijuluki-pohon-kematian-dari-jawa/",
-      "date": "2026-11-24",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "Perjuangan Masyarakat Tananahu Pertahankan Tanah Adat",
-      "url": "https://mongabay.co.id/2026/11/24/perjuangan-masyarakat-tananuhu-pertahankan-tanah-adat/",
-      "date": "2026-11-24",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "RSS penerbit"
-    },
-    {
-      "title": "Saat Habitat Gajah Sumatera Terbakar, Apa Ada Indikasi Perburuan Satwa Liar?",
-      "url": "https://mongabay.co.id/short-article/2026/11/saat-habitat-gajah-sumatera-terbakar-apa-ada-indikasi-perburuan-satwa-liar/",
-      "date": "2026-11-24",
-      "source": "Mongabay Indonesia",
-      "source_id": "mongabay",
-      "via": "RSS penerbit"
     }
   ],
   "status": [
@@ -4009,7 +4009,7 @@
       "name": "Mongabay Indonesia",
       "mode": "publisher_rss",
       "label": "RSS penerbit",
-      "count": 267
+      "count": 265
     },
     {
       "id": "greenpeace",
@@ -4051,14 +4051,14 @@
       "name": "WWF Indonesia",
       "mode": "google_news",
       "label": "Google News RSS (pencarian situs)",
-      "count": 21
+      "count": 22
     },
     {
       "id": "burung",
       "name": "Burung Indonesia",
-      "mode": "publisher_rss",
-      "label": "RSS penerbit",
-      "count": 14
+      "mode": "google_news",
+      "label": "Google News RSS (pencarian situs)",
+      "count": 15
     },
     {
       "id": "wcs",
